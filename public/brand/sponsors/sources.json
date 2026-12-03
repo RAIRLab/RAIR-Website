@@ -1,0 +1,32 @@
+{
+  "IBM": {
+    "file": "ibm.png", "width": 720, "height": 268,
+    "source": "https://www.ibm.com/content/dam/worldwide-content/creative-assets/s-migr/ul/g/18/f9/ibm_logo_pos_blue60_rgb.png",
+    "context": "https://www.ibm.com/us-en",
+    "note": "IBM's positive blue eight-bar logo. Removed only transparent outer canvas; all artwork pixels are unchanged."
+  },
+  "ONR": {
+    "file": "onr.png", "width": 800, "height": 441,
+    "source": "https://www.onr.navy.mil/assets/styles/cke_media_resize_large/public/2025-08/ONR-logo-trademark.png?itok=f8kyBGzD",
+    "context": "https://www.onr.navy.mil/work-with-us/manage-your-award/manage-contract-award",
+    "note": "Original ONR award acknowledgement artwork, including its financial-support notice."
+  },
+  "NSF": {
+    "file": "nsf.png", "width": 299, "height": 300,
+    "source": "https://nsf-gov-resources.nsf.gov/styles/featured_content_tablet/s3/2023-10/NSF_Official_logo_Med_Res_600ppi_rectangle.png?itok=G01s-MfI",
+    "context": "https://www.nsf.gov/policies/brand",
+    "note": "Official full-color logo from NSF Brand Standards. Removed only transparent outer canvas."
+  },
+  "AFOSR": {
+    "file": "afosr.png", "width": 582, "height": 144,
+    "source": "https://afresearchlab.com/wp-content/uploads/2024/10/Neuroscience-Fact-Sheet_v7.pdf#page=1",
+    "context": "https://afresearchlab.com/air-force-office-of-scientific-research/",
+    "note": "Original reverse directorate lockup, extracted with its transparency mask from the first page of AFOSR's Cognitive & Computational Neuroscience Program fact sheet."
+  },
+  "AFRL": {
+    "file": "afrl.jpg", "width": 998, "height": 217,
+    "source": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2404/8347728/1000w_q95.jpg",
+    "context": "https://www.dvidshub.net/image/8347728/afrl-primary-logos",
+    "note": "Unmodified blue AFRL logo with the full laboratory name, released by Air Force Research Laboratory via DVIDS."
+  }
+}

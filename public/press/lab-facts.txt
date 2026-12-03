@@ -1,0 +1,21 @@
+RAIR Lab | Press fact sheet
+
+The Rensselaer Artificial Intelligence and Reasoning Laboratory (RAIR Lab) at Rensselaer Polytechnic Institute in Troy, New York, studies how people and machines reason. Directed by Selmer Bringsjord, the lab uses formal logic to build and test systems that draw conclusions, plan actions, and explain their reasoning. Its projects include automated theorem proving, robot perception, and moral reasoning in artificial agents.
+
+Full name: Rensselaer Artificial Intelligence and Reasoning Laboratory
+Short name: RAIR Lab
+Institution: Rensselaer Polytechnic Institute (RPI)
+Location: Troy, New York, United States
+Director: Selmer Bringsjord
+
+Media inquiries and interview arrangements
+RPI Media Relations: newsmedia@rpi.edu
+https://news.rpi.edu/media-relations
+
+Lab research inquiries
+Selmer Bringsjord: selmerbringsjord@gmail.com
+https://kryten.mm.rpi.edu/selmerbringsjord.html
+
+Research resources
+RAIR Lab software: https://github.com/RAIRLab
+RAIR Lab videos: https://www.youtube.com/@rairlab7306

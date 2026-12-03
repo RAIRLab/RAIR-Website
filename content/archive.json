@@ -1,0 +1,179 @@
+{
+  "sources": {
+    "members": "https://web.archive.org/web/20260418171549/https://rair.cogsci.rpi.edu/members/",
+    "projects": "https://web.archive.org/web/20260616023735/https://rair.cogsci.rpi.edu/projects/"
+  },
+  "people": [
+    {
+      "slug": "selmer-bringsjord",
+      "name": "Selmer Bringsjord",
+      "role": "Director, RAIR Lab",
+      "interests": [
+        "Artificial intelligence",
+        "Cognitive science",
+        "Philosophy of mind",
+        "Mathematical logic",
+        "Philosophical logic",
+        "Computability theory"
+      ],
+      "contact": "selmerbringsjord@gmail.com",
+      "url": "https://kryten.mm.rpi.edu/selmerbringsjord.html",
+      "photo": "/portraits/selmer-bringsjord.webp",
+      "photoSource": "https://web.archive.org/web/20240722162125id_/https://rair.wp.rpi.edu/files/2014/09/628x471.jpg",
+      "rosterLink": "http://rair.wp.rpi.edu/members/faculty/selmer-bringsjord/",
+      "fields": [
+        "CS",
+        "CogSci"
+      ]
+    },
+    {
+      "slug": "bram-van-heuveln",
+      "name": "Bram van Heuveln",
+      "role": "Assistant Director, RAIR Lab",
+      "interests": [
+        "Existential graphs",
+        "Busy beaver",
+        "Grid logic"
+      ],
+      "contact": "heuveb@rpi.edu",
+      "url": "https://homepages.hass.rpi.edu/heuveb/",
+      "photo": "/portraits/bram-van-heuveln.webp",
+      "photoSource": "https://web.archive.org/web/20240616070140id_/https://rair.cogsci.rpi.edu/files/2019/09/Bram_Headshot.jpg",
+      "rosterLink": "https://rair.cogsci.rpi.edu/members/faculty/bram-van-heuveln/",
+      "group": "associated-faculty",
+      "fields": [
+        "CogSci"
+      ]
+    },
+    {
+      "slug": "james-oswald",
+      "name": "James Oswald",
+      "role": "Doctoral Student, Computer Science",
+      "interests": [
+        "Artificial intelligence",
+        "Automated reasoning",
+        "Modal logic",
+        "Artificial general intelligence"
+      ],
+      "contact": "oswalj@rpi.edu",
+      "url": "https://jamesoswald.dev/",
+      "photo": "/portraits/james-oswald.webp",
+      "photoSource": "https://web.archive.org/web/20260828124322id_/https://rair.cogsci.rpi.edu/files/2022/10/1649480269147.jpg",
+      "rosterLink": "https://rair.cogsci.rpi.edu/members/graduate-students/james-oswald/",
+      "fields": [
+        "CS"
+      ]
+    },
+    {
+      "slug": "thomas-ferguson",
+      "name": "Thomas Ferguson",
+      "photo": "/portraits/thomas-ferguson.webp",
+      "photoSource": "https://faculty.rpi.edu/sites/default/files/2023-11/fergut5_Thomas_Ferguson_Square.jpg",
+      "group": "associated-faculty",
+      "role": "Associate Professor, Cognitive Science",
+      "interests": [
+        "Mathematical logic",
+        "Philosophical logic",
+        "Computational logic",
+        "Formal epistemology"
+      ],
+      "contact": "fergut5@rpi.edu",
+      "url": "https://faculty.rpi.edu/thomas-ferguson",
+      "profileSource": "https://faculty.rpi.edu/thomas-ferguson",
+      "fields": [
+        "CS",
+        "CogSci"
+      ]
+    },
+    {
+      "slug": "gwendolyn-morgan",
+      "name": "Gwendolyn Morgan",
+      "role": "Doctoral Student, Cognitive Science",
+      "interests": [
+        "Artificial intelligence",
+        "Human factors",
+        "Human–computer interaction",
+        "Logic"
+      ],
+      "profileSource": "https://hass.rpi.edu/people/gwendolyn-morgan",
+      "photo": "/portraits/gwendolyn-morgan.webp",
+      "photoSource": "https://hass.rpi.edu/sites/default/files/styles/large/public/2024-08/Gwendolyn_Morgan_Gwendolyn%20Morgan.png?itok=yAkAs-9y",
+      "contact": "morgag@rpi.edu",
+      "fields": [
+        "CogSci"
+      ]
+    },
+    {
+      "slug": "xiye-fan",
+      "name": "Xiye Fan",
+      "role": "Doctoral Student, Cognitive Science",
+      "interests": [
+        "Neuro-symbolic AI",
+        "Human reasoning",
+        "Temporal logic",
+        "History of logic"
+      ],
+      "profileSource": "https://hass.rpi.edu/people/xiye-fan",
+      "photo": "/portraits/xiye-fan.webp",
+      "photoSource": "https://hass.rpi.edu/sites/default/files/styles/large/public/2025-12/Xiye%20Fan.jpg?itok=peihp2Ic",
+      "fields": [
+        "CogSci"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "great-computational-intelligence",
+      "name": "Great Computational Intelligence",
+      "description": "The lab set out to build systems that could solve difficult problems across different domains.",
+      "contact": "Michael Giancola",
+      "url": "https://web.archive.org/web/20260616021223/https://rair.cogsci.rpi.edu/projects/great-computational-intelligence/",
+      "source": "https://web.archive.org/web/20260616023735/https://rair.cogsci.rpi.edu/projects/",
+      "originalUrl": "https://rair.cogsci.rpi.edu/projects/great-computational-intelligence/"
+    },
+    {
+      "slug": "surmounting-arrows-impossibility-theorem",
+      "name": "Surmounting Arrow's Impossibility Theorem",
+      "description": "The project asked whether AI could help people combine individual preferences into a group decision in settings constrained by Arrow’s impossibility theorem.",
+      "contact": "Michael Giancola",
+      "url": "https://web.archive.org/web/20240625064210/https://rair.cogsci.rpi.edu/projects/surmounting-arrows-impossibility-theorem/",
+      "source": "https://web.archive.org/web/20260616023735/https://rair.cogsci.rpi.edu/projects/",
+      "originalUrl": "https://rair.cogsci.rpi.edu/surmounting-arrows-impossibility-theorem/"
+    },
+    {
+      "slug": "tentacular-artificial-intelligence",
+      "name": "Tentacular Artificial Intelligence",
+      "description": "This work explored how an intelligent agent could draw on other computers, sensors, and online resources while solving a problem.",
+      "contact": "Selmer Bringsjord",
+      "url": "https://web.archive.org/web/20260616030759/https://rair.cogsci.rpi.edu/projects/tentacular-artificial-intelligence/",
+      "source": "https://web.archive.org/web/20260616023735/https://rair.cogsci.rpi.edu/projects/",
+      "originalUrl": "https://rair.cogsci.rpi.edu/projects/tentacular-artificial-intelligence/"
+    },
+    {
+      "slug": "deontic-cognitive-event-calculus",
+      "name": "The Deontic Cognitive Event Calculus (DCEC*)",
+      "description": "DCEC* extends first-order event calculus with modal operators for reasoning about agents’ beliefs, knowledge, and obligations.",
+      "contact": "Rikhiya Ghosh",
+      "url": "https://web.archive.org/web/20240625141548/https://rair.cogsci.rpi.edu/projects/cognitive-calculi/the-deontic-cognitive-event-calculus-dcec/",
+      "source": "https://web.archive.org/web/20260616023735/https://rair.cogsci.rpi.edu/projects/",
+      "originalUrl": "http://rair.wp.rpi.edu/projects/the-deontic-cognitive-event-calculus-dcec/"
+    },
+    {
+      "slug": "moral-reasoning-muri",
+      "name": "Moral Reasoning MURI",
+      "description": "Researchers at RPI, Tufts, and Brown studied how robots could represent moral dilemmas and reason about possible actions.",
+      "contact": "John Licato",
+      "url": "https://web.archive.org/web/20260616033942/https://rair.cogsci.rpi.edu/projects/muri/",
+      "source": "https://web.archive.org/web/20260616023735/https://rair.cogsci.rpi.edu/projects/",
+      "originalUrl": "http://rair.cogsci.rpi.edu/projects/muri/"
+    }
+  ],
+  "interestArticles": {
+    "Existential graphs": "Existential graph",
+    "Grid logic": "Logic puzzle",
+    "Large language models": "Large language model",
+    "Vision–language–action models": "Vision–language–action model",
+    "Human factors": "Ergonomics",
+    "Human reasoning": "Psychology of reasoning"
+  }
+}

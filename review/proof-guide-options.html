@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What is this? · Three drafts for RAIR Lab</title><style>:root {color-scheme:dark light;--paper:#121518;--ink:#edf1ef;--muted:#bcc6c3;--line:#465553;--link:#a2dece}
+* {box-sizing:border-box}
+body {margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 Arial,Helvetica,sans-serif}
+main {max-width:92rem;margin:auto;padding:clamp(1rem,4vw,4rem)}
+header {border-bottom:2px solid var(--line);padding-bottom:1.4rem}
+header p,.option {margin:0 0 .45rem;color:var(--muted);font-size:.85rem}
+h1 {margin:0;font-size:clamp(1.65rem,3vw,2.5rem);line-height:1.15}
+.versions {display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+article {padding:1.6rem clamp(.8rem,2vw,2rem) 1.3rem}
+article:first-child {padding-left:0}
+article:last-child {padding-right:0}
+article+article {border-left:1px solid var(--line)}
+h2 {margin:0 0 .8rem;font-size:1.25rem;line-height:1.25}
+p {margin:.75rem 0}
+a {color:var(--link);text-underline-offset:.18em}
+a:focus-visible {outline:2px solid currentColor;outline-offset:3px}
+footer {border-top:1px solid var(--line);padding-top:1.25rem}footer p {max-width:72ch}
+@media (max-width:48rem){.versions{display:block}article,article:first-child,article:last-child{padding:1.1rem 0}article+article{border-left:0;border-top:1px solid var(--line)}}
+@media (prefers-color-scheme:light){:root{--paper:#fff;--ink:#172322;--muted:#4b5956;--line:#becbc7;--link:#006355}}
+@media print {main{max-width:none;padding:0}article{break-inside:avoid}body{font-size:10pt}}
+</style></head>
+<body>
+<main>
+  <header><p>RAIR Lab · Homepage proof search</p><h1>“What is this?” — three drafts</h1></header>
+  <div class="versions">
+    <article aria-labelledby="option-A">
+      <p class="option">A</p><h2 id="option-A">The drawer</h2>
+      <p>If a drawer holds a key and a coin, you know it holds a key. You don’t have to open the drawer. What you were told is enough.</p>
+      <p>The computer is looking for steps like that. The blue dots are the facts it starts with. Follow the arrows in a finished proof and you can see how those facts lead to the goal.</p>
+    </article>
+    <article aria-labelledby="option-B">
+      <p class="option">B</p><h2 id="option-B">The two envelopes</h2>
+      <p>A ticket is in one of two envelopes, one red and one blue. You open the red one. It’s empty. You know where the ticket is before you even touch the blue envelope.</p>
+      <p>Here the computer gets a set of clues and a goal. Its job is to show why the goal follows from the clues, just as you could explain why the ticket must be in the blue envelope.</p>
+    </article>
+    <article aria-labelledby="option-C">
+      <p class="option">C</p><h2 id="option-C">Watch the blue dots</h2>
+      <p>The blue dots are what the computer is told at the start of a puzzle. The goal is what it’s trying to show. An arrow points from one idea to the next one that uses it.</p>
+      <p>See a diamond? That’s the computer asking, “What if this were true?” When it finds a proof, the dead ends disappear. What’s left is an explanation you can follow one arrow at a time.</p>
+    </article>
+  </div>
+  <footer>
+    <p class="option">Shared closing for all three drafts</p>
+    <p>Logicians call this way of reasoning <a href="https://en.wikipedia.org/wiki/Natural_deduction">natural deduction</a>. At RAIR Lab we’ve built tools for drawing proofs: <a href="https://kryten.mm.rpi.edu/Bringsjord_etal_Slate_cmna_crc_061708.pdf">Slate</a>, <a href="https://www.logicamodernapproach.com/">HyperSlate</a>, <a href="https://github.com/RAIRLab/lazyslate">LazySlate</a>, and even a virtual reality version, <a href="https://github.com/RAIRLab/VirtualSlate">VirtualSlate</a>. <a href="https://arxiv.org/pdf/2311.10440#page=5">See what a proof looks like in HyperSlate and LazySlate.</a></p>
+  </footer>
+</main>
+</body></html>

@@ -1,0 +1,69 @@
+{
+  "checked": "2026-12-03",
+  "assets": [
+    {
+      "file": "rair-wordmark.svg",
+      "variants": ["rair-wordmark-white.svg"],
+      "source": "rair-wordmark.png",
+      "adaptation": "Vector trace of the presentation logo. Shared seal details and letterforms were traced from the higher-resolution organization avatar and aligned to the presentation artwork. White field and drop shadows omitted.",
+      "viewBox": "0 0 290 92",
+      "background": "Transparent",
+      "display": "Black and blue lettering over a gray seal for light backgrounds. The white version uses identical paths with a translucent white seal."
+    },
+    {
+      "file": "rair-avatar.svg",
+      "variants": ["rair-avatar-white.svg"],
+      "source": "rair-avatar.png",
+      "adaptation": "Vector trace of the original square seal and overlaid lettering. Details visible in the presentation logo were used where the original shadow obscures the seal.",
+      "viewBox": "0 0 460 460",
+      "background": "Transparent"
+    },
+    {
+      "file": "rair-wordmark.png",
+      "organization": "Rensselaer AI and Reasoning Lab",
+      "source": "https://kryten.mm.rpi.edu/SELPAP/NOTINSOLUBLE/NotInsoluble_LRB2021.pdf#page=1",
+      "placement": "The centered lab mark at the bottom of the title slide in Selmer Bringsjord, Naveen Sundar G, and Atriya Sen, A Solution to an Insoluble Problem (2021).",
+      "extraction": "The original RGB pixels were extracted from page 1, image /Im1 (PDF object 9 0), and saved losslessly as PNG. The mark was not traced, recolored, or cropped.",
+      "width": 290,
+      "height": 92,
+      "background": "Opaque white",
+      "display": "Retain the source proportions and white field. The institute seal is an integral part of this existing logo."
+    },
+    {
+      "file": "rair-avatar.png",
+      "organization": "Rensselaer AI and Reasoning Lab",
+      "source": "https://avatars.githubusercontent.com/u/2984267?v=4",
+      "placement": "Public organization avatar of the lab's RAIRLab GitHub organization.",
+      "context": "https://github.com/RAIRLab",
+      "record": "https://api.github.com/orgs/RAIRLab",
+      "extraction": "Original PNG, unchanged.",
+      "width": 460,
+      "height": 460,
+      "background": "Opaque white"
+    },
+    {
+      "file": "rpi-white.svg",
+      "organization": "Rensselaer Polytechnic Institute",
+      "source": "https://www.rpi.edu/themes/custom/rpi/img/RPI_Logo_White.svg",
+      "placement": "White logo used in both the header and footer of the university's own homepage.",
+      "context": "https://www.rpi.edu/",
+      "extraction": "Original SVG, unchanged.",
+      "width": 500,
+      "height": 302,
+      "viewBox": "0 0 500 302",
+      "background": "Transparent",
+      "display": "White artwork intended for a contrasting background. Preserve the original paths, bar, and aspect ratio."
+    }
+  ],
+  "historicalHeader": {
+    "page": "https://web.archive.org/web/20261016125416/https://rair.cogsci.rpi.edu/",
+    "asset": "https://web.archive.org/web/20261026032144id_/https://rair.cogsci.rpi.edu/files/2023/12/cropped-1630189209941.jpg",
+    "description": "The former homepage's #site-header home link wrapped a 1260 by 239 red-tinted campus photograph. It did not contain the RAIR wordmark."
+  },
+  "institutionalGuidance": {
+    "summary": "RPI directs campus users to its Brand Hub for approved logos and flags seal usage for approval. The detailed Logo System and Seal Usage pages redirect to campus sign-in. Check the current campus guidance before a public release.",
+    "toolkit": "https://studentexperience.rpi.edu/rpi-marketing-and-communications-toolkit/rpi-brand-resources",
+    "logoSystem": "https://brand.rpi.edu/document/4",
+    "brandTeam": "https://www.rpi.edu/brandandreputation"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "index": "https://web.archive.org/web/20260616033309/https://rair.cogsci.rpi.edu/in-the-media/",
+  "clips": "https://web.archive.org/web/20231003043112/https://rair.cogsci.rpi.edu/in-the-media/robotic-consciousness-feeling-and-reasoning-like-a-human/",
+  "note": "Each press headline links to the publisher. Original images come from publisher previews and the lab archive. The Wonder Conference uses the director’s portrait. Other stories use illustrative Pexels photographs cropped to thumbnail size.",
+  "stockPhotoLicense": "https://www.pexels.com/license/",
+  "stockPhotos": {
+    "paint-palette": {
+      "credit": "Lydia Love",
+      "source": "https://www.pexels.com/photo/watercolor-palette-in-close-up-shot-6167807/",
+      "alt": "Brushes resting on a watercolor palette."
+    },
+    "mechanical-calculator": {
+      "credit": "Pixabay",
+      "source": "https://www.pexels.com/photo/close-up-photography-of-gray-adding-machine-219570/",
+      "alt": "Round numbered keys on a mechanical adding machine."
+    },
+    "fountain-pen": {
+      "credit": "Pixabay",
+      "source": "https://www.pexels.com/photo/brown-ink-pen-101539/",
+      "alt": "A fountain pen nib above handwritten lines."
+    },
+    "robot": {
+      "credit": "Pavel Danilyuk",
+      "source": "https://www.pexels.com/photo/robot-on-a-black-background-8438865/",
+      "alt": "A robotic arm and gripper against a dark background."
+    },
+    "film-reels": {
+      "credit": "Nicolette Villavicencio",
+      "source": "https://www.pexels.com/photo/grayscale-photo-of-film-reels-5826828/",
+      "alt": "Two reels of film on a projector."
+    },
+    "circuit-board": {
+      "credit": "ClickerHappy",
+      "source": "https://www.pexels.com/photo/shallow-focus-photography-of-black-circuit-board-1448561/",
+      "alt": "Components on a printed circuit board."
+    },
+    "robot-toy": {
+      "credit": "Kindel Media",
+      "source": "https://www.pexels.com/photo/close-up-photo-of-toy-robot-8566462/",
+      "alt": "A toy robot with a face made of blue lights."
+    },
+    "stethoscope": {
+      "credit": "Pixabay",
+      "source": "https://www.pexels.com/photo/close-up-photo-of-a-stethoscope-40568/",
+      "alt": "A stethoscope resting on a medical form."
+    },
+    "delivery-robot": {
+      "credit": "Kindel Media",
+      "source": "https://www.pexels.com/photo/delivery-robot-on-pavement-8566576/",
+      "alt": "A small delivery robot on a paved walkway."
+    },
+    "server-racks": {
+      "credit": "Brett Sayles",
+      "source": "https://www.pexels.com/photo/server-racks-on-data-center-5480781/",
+      "alt": "A row of glass-fronted server racks."
+    },
+    "balance-scales": {
+      "credit": "Sora Shimazaki",
+      "source": "https://www.pexels.com/photo/judges-desk-with-gavel-and-scales-5669619/",
+      "alt": "A set of brass balance scales on a desk."
+    },
+    "toy-blocks": {
+      "credit": "Ann Hannes",
+      "source": "https://www.pexels.com/photo/close-up-photo-of-wooden-blocks-with-letters-6795596/",
+      "alt": "Wooden letter tiles scattered across a table."
+    },
+    "open-books": {
+      "credit": "Suzy Hazelwood",
+      "source": "https://www.pexels.com/photo/open-books-3723163/",
+      "alt": "Open books stacked on top of one another."
+    },
+    "typewriter": {
+      "credit": "Suzy Hazelwood",
+      "source": "https://www.pexels.com/photo/close-up-view-of-an-old-typewriter-3604571/",
+      "alt": "A typewriter with a line of text on the page."
+    },
+    "chess-pieces": {
+      "credit": "Vlada Karpovich",
+      "source": "https://www.pexels.com/photo/chess-pieces-on-the-chess-board-6114952/",
+      "alt": "Dark and light wooden pieces on a chessboard."
+    }
+  },
+  "supportingSources": {
+    "wsj-lovelace": "https://www.wsj.com/public/resources/documents/KoC5pbkTXDXGWGchCrBG-WSJNewsPaper-1-8-2024.pdf#page=15",
+    "nyt-computer-authors": "https://grandtextauto.soe.ucsc.edu/2004/11/",
+    "mit-storytelling": "https://kryten.mm.rpi.edu/chessistooeasy.pdf"
+  },
+  "appearanceDates": {
+    "inside-artificial-minds": "https://www.theatlantic.com/sponsored/rpi-2026/inside-artificial-minds/4100/",
+    "wonder-conference": "https://kryten.mm.rpi.edu/scb_vitae_110126.pdf#page=71",
+    "tedx-limassol": "https://kryten.mm.rpi.edu/scb_vitae_110126.pdf#page=80"
+  },
+  "images": {
+    "inside-artificial-minds.webp": "https://cdn.theatlantic.com/assets/marketing/prod/lead-imgs/2026/05/QA_Selmer-Bringsjord-10.31.01AM.png",
+    "wonder-conference.webp": "https://i.ytimg.com/vi/cD83632kkGc/hqdefault.jpg",
+    "tedx-limassol.webp": "https://i.ytimg.com/vi/2Y5eC9Vp5Do/hqdefault.jpg",
+    "robotic-consciousness.webp": "https://web.archive.org/web/20240709175539id_/https://rair.cogsci.rpi.edu/files/2021/04/condoc_3.png",
+    "durip-robots.webp": "https://web.archive.org/web/20240710001630id_/https://rair.cogsci.rpi.edu/files/2021/04/cozmo_helped_by2bots.png",
+    "academic-minute.webp": "https://web.archive.org/web/20240709071957im_/https://rair.cogsci.rpi.edu/files/2021/04/AcademicMinute-AACU.png",
+    "alumni-magazine.webp": "https://web.archive.org/web/20240709061756id_/https://rair.cogsci.rpi.edu/files/2021/04/RAIR-3.jpg"
+  }
+}

@@ -1,0 +1,15 @@
+RAIR Lab artwork
+
+rair-wordmark.svg and rair-wordmark-white.svg — vector adaptations of the horizontal presentation logo below.
+rair-avatar.svg and rair-avatar-white.svg — vector adaptations of the square organization logo below.
+These SVGs trace the existing RAIR lettering, lab name, and Rensselaer seal. The white field and drop shadows were removed. The color versions retain the black lettering, blue initials, and gray seal. The white versions use the same outlines, with the seal at reduced opacity so the lab name stays readable on a dark background.
+
+rair-wordmark.png — Rensselaer AI and Reasoning Lab wordmark, 290 x 92 pixels.
+Source: the lab's presentation by S. Bringsjord, N. S. Govindarajulu, and A. Sen, A Solution to an Insoluble Problem (2021), title slide.
+https://kryten.mm.rpi.edu/SELPAP/NOTINSOLUBLE/NotInsoluble_LRB2021.pdf#page=1
+
+rair-avatar.png — square RAIR Lab mark, 460 x 460 pixels.
+Source: the RAIR Lab's GitHub organization profile.
+https://github.com/RAIRLab
+
+Both PNGs retain the original artwork, proportions, and white background.

@@ -1,0 +1,268 @@
+{
+  "sponsors": {
+    "IBM": "International Business Machines",
+    "ONR": "Office of Naval Research",
+    "NSF": "National Science Foundation",
+    "AFOSR": "Air Force Office of Scientific Research",
+    "AFRL": "Air Force Research Laboratory",
+    "DTO": "Disruptive Technology Office",
+    "ARDA": "Advanced Research and Development Activity"
+  },
+  "banner": [
+    "IBM",
+    "ONR",
+    "NSF",
+    "AFOSR",
+    "AFRL"
+  ],
+  "projects": [
+    {
+      "id": "planning-domain-models",
+      "title": "Large Language Models as Planning Domain Model Generators",
+      "period": "2025",
+      "sponsors": [
+        "IBM"
+      ],
+      "description": "James Oswald and the IBM planning team studied how language models can turn descriptions of actions into formal models that an automated planner can use. Selmer Bringsjord led the RPI side of the project.",
+      "links": [
+        {
+          "label": "Research paper",
+          "url": "https://openreview.net/forum?id=mViZnanUbA"
+        },
+        {
+          "label": "Grant description",
+          "url": "https://kryten.mm.rpi.edu/scb_vitae_110126.pdf#page=51"
+        }
+      ]
+    },
+    {
+      "id": "peri-2",
+      "title": "PERI.2: Robot Perception and Artificial Teammates",
+      "period": "2021–2025",
+      "sponsors": [
+        "AFOSR",
+        "ONR"
+      ],
+      "description": "John Slowik led the lab’s work on PERI.2. An AFOSR equipment award supported the robot hardware for visual question answering and manipulation. An ONR award supported the platform for artificial teammates. Selmer Bringsjord was principal investigator on both awards.",
+      "links": [
+        {
+          "label": "PERI.2 paper",
+          "url": "https://doi.org/10.1007/978-3-031-19907-3_17"
+        },
+        {
+          "label": "AFOSR equipment award",
+          "url": "https://www.usaspending.gov/award/ASST_NON_FA95502110185_097/"
+        },
+        {
+          "label": "ONR teammate award",
+          "url": "https://www.usaspending.gov/award/ASST_NON_N000142212201_097/"
+        }
+      ]
+    },
+    {
+      "id": "surmounting-arrows-impossibility-theorem",
+      "title": "Surmounting Arrow’s Impossibility Theorem⁺ via Revolutionary Logicist AI",
+      "period": "2019–2021",
+      "sponsors": [
+        "ONR"
+      ],
+      "description": "What changes when voters must give reasons for their preferences? Selmer Bringsjord, Michael Giancola, and Naveen Sundar Govindarajulu studied how an automated reasoner could weigh those arguments in collective decisions.",
+      "links": [
+        {
+          "label": "Research paper",
+          "url": "https://kryten.mm.rpi.edu/Bringsjord_etal_AutomatedArgumentAdjudication.pdf#page=18"
+        },
+        {
+          "label": "Award N000141912558",
+          "url": "https://www.usaspending.gov/award/ASST_NON_N000141912558_097/"
+        }
+      ]
+    },
+    {
+      "id": "great-computational-intelligence",
+      "title": "Great Computational Intelligence",
+      "period": "2011–2023",
+      "sponsors": [
+        "AFOSR"
+      ],
+      "description": "Across three phases, the team combined reasoning by analogy with deductive proof to solve problems in the formal sciences. John Licato led the original graduate team, Atriya Sen led the Phase 2 graduate team, and Michael Giancola contributed to the later work.",
+      "links": [
+        {
+          "label": "Lab project archive",
+          "url": "https://web.archive.org/web/20260616021223/https://rair.cogsci.rpi.edu/projects/great-computational-intelligence/"
+        },
+        {
+          "label": "Original AFOSR award",
+          "url": "https://www.usaspending.gov/award/ASST_NON_FA95501210003_097/"
+        },
+        {
+          "label": "AFOSR follow-on award",
+          "url": "https://www.usaspending.gov/award/ASST_NON_FA95501710191_097/"
+        }
+      ]
+    },
+    {
+      "id": "logicist-machine-learning",
+      "title": "Advanced Logicist Machine Learning (Phase 1)",
+      "period": "2017–2021",
+      "sponsors": [
+        "ONR"
+      ],
+      "description": "Selmer Bringsjord and Naveen Sundar Govindarajulu investigated how a machine could learn through formal reasoning. The work used logic to represent what an agent knows and the inferences it can draw.",
+      "links": [
+        {
+          "label": "Research paper",
+          "url": "https://www.clawar.org/icres2022/wp-content/uploads/2022/07/ICRES2022-Proceedings-manuscript.pdf#page=77"
+        },
+        {
+          "label": "Award N000141712115",
+          "url": "https://www.usaspending.gov/award/ASST_NON_N000141712115_097/"
+        }
+      ]
+    },
+    {
+      "id": "moral-reasoning-muri",
+      "title": "Moral Competence in Computational Architectures for Robots: Foundations, Implementations, and Demonstrations",
+      "period": "2014–2019",
+      "sponsors": [
+        "ONR"
+      ],
+      "description": "Researchers at RPI, Tufts, and Brown studied how robots could represent moral dilemmas and reason about possible actions. The RAIR team included John Licato, Naveen Sundar Govindarajulu, Rikhiya Ghosh, and Atriya Sen.",
+      "links": [
+        {
+          "label": "Lab project archive",
+          "url": "https://web.archive.org/web/20260616033942/https://rair.cogsci.rpi.edu/projects/muri/"
+        },
+        {
+          "label": "ONR award",
+          "url": "https://www.usaspending.gov/award/ASST_NON_N000141410144_097/"
+        },
+        {
+          "label": "ONR continuation",
+          "url": "https://www.usaspending.gov/award/ASST_NON_N000141612278_097/"
+        }
+      ]
+    },
+    {
+      "id": "watson-at-rpi",
+      "title": "Watson at RPI (Shared University Research Award)",
+      "period": "2013",
+      "sponsors": [
+        "IBM"
+      ],
+      "description": "IBM brought Watson to RPI through a Shared University Research Award. Selmer Bringsjord and Naveen Sundar Govindarajulu examined how formal reasoning could complement Watson’s approach to answering questions.",
+      "links": [
+        {
+          "label": "Watson paper",
+          "url": "https://kryten.mm.rpi.edu/SB_NSG_Watson_Leibniz_PT-AI_061414.pdf#page=1"
+        },
+        {
+          "label": "RPI announcement",
+          "url": "https://news.rpi.edu/luwakkey/3126"
+        }
+      ]
+    },
+    {
+      "id": "moral-reasoning-in-clarion",
+      "title": "Psychometric Analogico-Deductive Moral Reasoning in CLARION",
+      "period": "2012–2015",
+      "sponsors": [
+        "ONR"
+      ],
+      "description": "John Licato, Ron Sun, and Selmer Bringsjord studied how CLARION, a computational model of cognition, could represent structured knowledge and use both analogy and deduction to reason about moral questions.",
+      "links": [
+        {
+          "label": "Architecture paper",
+          "url": "https://kryten.mm.rpi.edu/JL_RS_SB_hybrid_IJCNN2014_012014.pdf#page=1"
+        },
+        {
+          "label": "Award N000141310342",
+          "url": "https://www.usaspending.gov/award/ASST_NON_N000141310342_097/"
+        }
+      ]
+    },
+    {
+      "id": "ariva-akrriv",
+      "title": "ARIVA / A-SpaceX (AKRRIV)",
+      "period": "2006 kickoff",
+      "sponsors": [
+        "DTO"
+      ],
+      "description": "For the ARIVA program, later called A-SpaceX, the lab worked on interactive ways to visualize knowledge and reasoning. Andrew Shilliday and Joshua Taylor developed software on the RAIR team with Micah Clark and Trevor Housten.",
+      "links": [
+        {
+          "label": "Project kickoff",
+          "url": "https://kryten.mm.rpi.edu/PRES/AKRRIV_ARIVA_KICK/RL_ARIVA_AKRRIV_kickoff_prez_102606.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "reasoning-for-wargaming",
+      "title": "New Architectures, Algorithms, and Designs that Lead to Implemented Machine Reasoning over Knowledge in Epistemic & Deontic Formats, in the Service of Wargaming",
+      "period": "2004–2005",
+      "sponsors": [
+        "AFRL"
+      ],
+      "description": "Yingrui Yang, Selmer Bringsjord, and Konstantine Arkoudas studied how a reasoning system could represent what people know and what they are obliged to do in a simulated scenario.",
+      "links": [
+        {
+          "label": "Project presentation",
+          "url": "https://kryten.mm.rpi.edu/PRES/PNNL0805/sb_pnnlprez_080805.pdf#page=1"
+        },
+        {
+          "label": "Grant description",
+          "url": "https://kryten.mm.rpi.edu/scb_vitae_110126.pdf#page=53"
+        }
+      ]
+    },
+    {
+      "id": "busy-beaver",
+      "title": "Simulation and Analysis of Large Scale Complex Systems",
+      "period": "2003–2005",
+      "sponsors": [
+        "NSF"
+      ],
+      "description": "This award supported RAIR’s work on the busy beaver problem: how many marks can a Turing machine with a fixed number of states leave on its tape before halting? Owen Kellett, Bram van Heuveln, and Kyle Ross investigated the problem with Selmer Bringsjord.",
+      "links": [
+        {
+          "label": "Busy beaver paper",
+          "url": "https://homepages.hass.rpi.edu/heuveb/research/BB/downloads/superpaper.pdf#page=1"
+        },
+        {
+          "label": "NSF award 0323324",
+          "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=0323324"
+        }
+      ]
+    },
+    {
+      "id": "sage",
+      "title": "The SAGE Environment in Support of Novel Intelligence from Massive Data (NIMD Program)",
+      "period": "2002–2005",
+      "sponsors": [
+        "ARDA"
+      ],
+      "description": "Andrew Shilliday and Joshua Taylor were the lead developers of Slate, a visual reasoning tool for the SAGE project. It let analysts express arguments as diagrams and check the steps with automated reasoning tools.",
+      "links": [
+        {
+          "label": "Slate presentation",
+          "url": "https://kryten.mm.rpi.edu/PRES/PNNL0805/sb_pnnlprez_080805.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "ikris",
+      "title": "IKRIS",
+      "period": "2005–2006",
+      "sponsors": [
+        "DTO"
+      ],
+      "description": "Selmer Bringsjord, Andrew Shilliday, and Joshua Taylor participated in this MITRE-managed effort to help reasoning systems exchange knowledge. One aim was to translate knowledge written in Slate’s logic into Common Logic.",
+      "links": [
+        {
+          "label": "IKRIS report",
+          "url": "https://www.jfsowa.com/ikl/IKLmitre2.pdf#page=7"
+        }
+      ]
+    }
+  ]
+}
