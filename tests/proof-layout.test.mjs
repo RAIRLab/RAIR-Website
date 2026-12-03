@@ -4,7 +4,7 @@ import {parseProblem} from '../src/web/formula.js';
 import {search} from '../src/web/logic.js';
 import {patterns} from '../src/web/problems.js';
 import {challenges,challengeProblem,challengeHints} from '../src/web/challenges.js';
-import {proofLayout} from '../src/web/proof-layout.js';
+import {proofLayout,edgeLabelBox} from '../src/web/proof-layout.js';
 
 function run(statement){
  const it=search(parseProblem(statement)),events=[];let s;
@@ -72,4 +72,16 @@ test('Dreadbury branches occupy both floor axes, even viewed edge-on',()=>{
  const busy=[...ranks.values()].filter(rank=>rank.length>=6);
  assert.ok(busy.length>=4);
  for(const rank of busy)assert.ok(width(rank,Math.PI/2)>.45);
+});
+
+test('rule labels stay on visible, uncrowded parts of their own edge',()=>{
+ const p={x:20,y:50},c={x:100,y:50},q={x:180,y:50};
+ const place=free=>edgeLabelBox(p,c,q,20,12,200,100,free);
+ assert.deepEqual(place(()=>true),{x:90,y:44,w:20,h:12});
+ const moved=place(box=>Math.abs(box.x-90)>10);
+ assert.ok(moved&&Math.abs(moved.x-90)>10);
+ assert.ok(Math.abs(moved.y-44)<1e-9);
+ assert.equal(place(()=>false),null);
+ assert.equal(edgeLabelBox(p,c,q,20,12,200,40,()=>true),null);
+ assert.equal(edgeLabelBox(p,p,{x:21,y:50},20,12,200,100,()=>true),null);
 });

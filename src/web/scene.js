@@ -1,6 +1,6 @@
 import {ruleInfo,ruleColor,ruleName} from './rules.js';
 import {contextBrackets} from './logic.js';
-import {branchLayout,proofLayout} from './proof-layout.js';
+import {branchLayout,proofLayout,edgeLabelBox} from './proof-layout.js';
 import * as THREE from '../vendor/three/three.module.min.js';
 
 // Each assumption owns one vertex. A use is an edge from that vertex to
@@ -136,14 +136,14 @@ export function makeScene(host,inspect,holdCamera) {
     n.side=owner?.side??1;return n;
   }
   function addEdge(id,source,target,rule){
-    const color=ruleColor(rule),group=svg('g'),path=svg('path'),leader=svg('path'),title=svg('title');
+    const color=ruleColor(rule),group=svg('g'),path=svg('path'),title=svg('title');
     title.textContent=ruleName(rule)+': '+source.formula+' to '+target.formula;
     path.setAttribute('stroke',color);path.setAttribute('marker-end','url(#arrow-'+rule.codePointAt(0)+'-'+rule.at(-1)+')');
-    leader.setAttribute('stroke',color);leader.setAttribute('opacity','.65');group.append(title,path,leader);overlay.append(group);
-    const label=document.createElement('span');label.className='edge-label';label.textContent=rule;label.title=title.textContent;label.style.color=color;labelLayer.append(label);
+    group.append(title,path);overlay.append(group);
+    const label=document.createElement('span');label.className='edge-label';label.style.visibility='hidden';label.textContent=rule;label.title=title.textContent;label.style.color=color;labelLayer.append(label);
     group.dataset.rule=rule;group.dataset.source=source.id;group.dataset.target=target.id;
     const similar=[...edges.values()].filter(e=>e.source===source&&e.target===target);
-    const e={id,source,target,rule,group,path,leader,label,lane:similar.length};edges.set(id,e);
+    const e={id,source,target,rule,group,path,label,lane:similar.length};edges.set(id,e);
   }
   function begin(premises){clear();manyPremises=premises.length>6;host.classList.toggle('many-premises',manyPremises);premises.forEach(addAssumption);layout()}
   function finish(proof){
@@ -232,21 +232,9 @@ export function makeScene(host,inspect,holdCamera) {
       const c={x:(p.x+q.x)/2-uy*bend*(1-start),y:(p.y+q.y)/2+ux*bend*(1-start)};
       e.path.setAttribute('d','M'+p.x+' '+p.y+' Q'+c.x+' '+c.y+' '+q.x+' '+q.y);
       if(e.source.state==='fail'||e.retiring)e.path.setAttribute('stroke-dasharray','4 3');
-      const point=t=>({x:(1-t)**2*p.x+2*t*(1-t)*c.x+t*t*q.x,y:(1-t)**2*p.y+2*t*(1-t)*c.y+t*t*q.y});
-      const w=e.label.offsetWidth,h=e.label.offsetHeight;let box,anchor;
-      for(const t of [.5,.32,.68,.2,.8]){
-        anchor=point(t);box=rect(anchor.x,anchor.y-h/2,w,h);if(free(box))break;
-      }
-      if(!free(box)){
-        anchor=point(.5);
-        // Crossed edges keep their symbols. Move the label to the nearest
-        // free spot and draw a leader back to its own edge.
-        outer:for(let r=1;r<=Math.ceil(Math.max(width,height)/16);r++){
-          for(let k=0;k<8;k++){const u=k*Math.PI/4;box=rect(anchor.x+r*16*Math.cos(u),anchor.y-h/2+r*16*Math.sin(u),w,h);if(free(box))break outer}
-        }
-      }
-      e.leader.setAttribute('d',Math.hypot(box.x+w/2-anchor.x,box.y+h/2-anchor.y)>6?'M'+anchor.x+' '+anchor.y+' L'+(box.x+w/2)+' '+(box.y+h/2):'');
-      labelAt(e.label,box);
+      const box=edgeLabelBox(p,c,q,e.label.offsetWidth,e.label.offsetHeight,width,height,free);
+      e.label.style.visibility=box?'visible':'hidden';
+      if(box)labelAt(e.label,box);
     }
     renderer.render(scene,camera);if(moving)schedule();
   }

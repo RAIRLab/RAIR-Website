@@ -83,3 +83,14 @@ export function proofLayout(proof){
   }
   return {positions,vertices,depth};
 }
+
+/** A rule label stays on its own projected edge or is omitted for this frame. */
+export function edgeLabelBox(p,c,q,w,h,width,height,free){
+  if(Math.hypot(q.x-p.x,q.y-p.y)<8)return null;
+  for(const t of [.5,.32,.68,.2,.8]){
+    const u=1-t,x=u*u*p.x+2*u*t*c.x+t*t*q.x-w/2,y=u*u*p.y+2*u*t*c.y+t*t*q.y-h/2;
+    const box={x,y,w,h};
+    if(x>=2&&x+w<=width-2&&y>=1&&y+h<=height-1&&free(box))return box;
+  }
+  return null;
+}
