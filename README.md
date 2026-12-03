@@ -1,6 +1,8 @@
 # RAIR Lab website
 
-A local preview of the Rensselaer Artificial Intelligence and Reasoning Laboratory website. The output is static HTML and can be served directly by GitHub Pages. No external scripts, fonts, or APIs are needed to view the site.
+> **Under construction.** The [GitHub Pages site](https://rairlab.github.io/RAIR-Website/) is a preview of the redesigned RAIR Lab website.
+
+Source for the Rensselaer Artificial Intelligence and Reasoning Laboratory website. No external scripts, fonts, or APIs are needed to view the site.
 
 ## Run locally
 
@@ -43,11 +45,11 @@ The [algebra challenges](src/web/algebra-challenges.js) display the group or vec
 
 Run `npm test` to check the content readers, generated searches, and independent proof checker. Run `npm run build` to generate the static pages and their local assets.
 
-## Public preview
+## GitHub Pages deployment
 
-Run `RAIR_PREVIEW=1 npm run build` to add the **Under construction** banner. The [GitHub Pages preview](https://rairlab.github.io/RAIR-Website-Preview/) serves the contents of `dist/` from the `main` branch of [RAIRLab/RAIR-Website-Preview](https://github.com/RAIRLab/RAIR-Website-Preview). Publish only the built files, including `.nojekyll`. The source and review files live in the private repository.
+The **Deploy to GitHub Pages** workflow runs on pushes to `main`. It tests the site, builds it with `RAIR_PREVIEW=1` to show the **Under construction** banner, and deploys `dist/` to the [GitHub Pages site](https://rairlab.github.io/RAIR-Website/). Run `RAIR_PREVIEW=1 npm run preview` to see the banner locally.
 
-## Before a public release
+## Before replacing the existing lab site
 
 Use the local review to confirm current roles and affiliations, BS alumni and years, and project status. The preview keeps the former lab's roster and projects dated. The SVN link is preserved; a member should confirm it from the usual lab network. Source URLs for people and projects are in the content file.
 
