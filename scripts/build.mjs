@@ -17,6 +17,9 @@ const publications=readPublications(await readFile(path.join(root,'content/publi
 const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const link=(url,text)=>'<a href="'+esc(url)+'">'+esc(text)+'</a>';
 const full='Rensselaer Artificial Intelligence and Reasoning Laboratory';
+const previewNotice=process.env.RAIR_PREVIEW==='1'
+ ? '<p class="preview-notice"><strong>Under construction.</strong> This is a preview of the redesigned RAIR Lab website.</p>'
+ : '';
 function labWordmark(className){
  return ['light','white'].map(tone=>`<img class="${className} wordmark-${tone}" src="/brand/rair-wordmark${tone==='white'?'-white':''}.svg" width="290" height="92" alt="Rensselaer AI and Reasoning Lab">`).join('');
 }
@@ -36,6 +39,7 @@ async function page(route,title,desc,body,section=route){
 <link rel="icon" href="/brand/rair-avatar.png" type="image/png"><link rel="stylesheet" href="/site.css">
 </head><body${route==='/'?' class="landing"':''}>
 <a class="skip" href="#main">Skip to content</a>
+${previewNotice}
 <header><div class="wrap bar">
 <div class="institutional-marks"><a class="brand" href="/" aria-label="RAIR Lab home">${labWordmark('lab-logo')}</a>
 <a class="institute" href="https://www.rpi.edu/" aria-label="RPI homepage"><img src="/brand/rpi-white.svg" width="500" height="302" alt="RPI"></a></div>

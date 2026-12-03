@@ -1,6 +1,7 @@
 :root{color-scheme:dark;--paper:#121518;--ink:#f2f3f1;--muted:#bac1c4;--rule:#394146;--red:#ff989c;--accent:#ed3644;--teal:#a2dece;--sans:Arial,Helvetica,sans-serif;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:100%}
 *{box-sizing:border-box}body{margin:0}a{color:var(--teal);text-underline-offset:.22em;text-decoration-thickness:1px}a:hover{text-decoration:underline;color:var(--red)}a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #d48b23;outline-offset:4px}button,summary{font:inherit;cursor:pointer}button{border-radius:0}button:disabled{opacity:.55;cursor:default}[hidden]{display:none!important}.wrap{max-width:1392px;width:100%;margin:auto;padding-inline:clamp(1rem,4.8vw,5rem)}
 .skip{position:fixed;z-index:10;top:-5rem;left:1rem;padding:1rem;background:var(--ink);color:var(--paper)}.skip:focus{top:1rem}
+.preview-notice{padding:.55rem 1rem;background:#ffe4a8;color:#38270e;border-bottom:1px solid #d6a44b;text-align:center;font-size:.9rem;line-height:1.45}
 header{border-bottom:1px solid var(--rule);background:#0d1013}.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:74px}.institutional-marks{display:flex;align-items:center;gap:1.15rem;padding-block:.72rem;flex:none}
 .brand,.institute{display:flex;align-items:center;text-decoration:none;flex:none}
 .lab-logo{display:block;width:10.25rem;height:auto}

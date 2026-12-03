@@ -43,6 +43,10 @@ The [algebra challenges](src/web/algebra-challenges.js) display the group or vec
 
 Run `npm test` to check the content readers, generated searches, and independent proof checker. Run `npm run build` to generate the static pages and their local assets.
 
+## Public preview
+
+Run `RAIR_PREVIEW=1 npm run build` to add the **Under construction** banner. The [GitHub Pages preview](https://rairlab.github.io/RAIR-Website-Preview/) serves the contents of `dist/` from the `main` branch of [RAIRLab/RAIR-Website-Preview](https://github.com/RAIRLab/RAIR-Website-Preview). Publish only the built files, including `.nojekyll`. The source and review files live in the private repository.
+
 ## Before a public release
 
 Use the local review to confirm current roles and affiliations, BS alumni and years, and project status. The preview keeps the former lab's roster and projects dated. The SVN link is preserved; a member should confirm it from the usual lab network. Source URLs for people and projects are in the content file.
