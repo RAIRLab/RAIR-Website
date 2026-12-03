@@ -39,8 +39,9 @@ async function page(route,title,desc,body,section=route){
 <link rel="icon" href="/brand/rair-avatar.png" type="image/png"><link rel="stylesheet" href="/site.css">
 </head><body${route==='/'?' class="landing"':''}>
 <a class="skip" href="#main">Skip to content</a>
+<header>
 ${previewNotice}
-<header><div class="wrap bar">
+<div class="wrap bar">
 <div class="institutional-marks"><a class="brand" href="/" aria-label="RAIR Lab home">${labWordmark('lab-logo')}</a>
 <a class="institute" href="https://www.rpi.edu/" aria-label="RPI homepage"><img src="/brand/rpi-white.svg" width="500" height="302" alt="RPI"></a></div>
 <${titleTag} class="lab-title">${full}</${titleTag}>
