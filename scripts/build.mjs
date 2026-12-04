@@ -89,16 +89,16 @@ function memberTable(members,headingId){
  return '<table class="member-table" aria-labelledby="'+headingId+'"><colgroup><col class="photo-column"><col class="name-column"><col></colgroup><thead><tr><th scope="col">Photo</th><th scope="col">Member</th><th scope="col">Research interests</th></tr></thead><tbody>'+rows.join('')+'</tbody></table>';
 }
 const current=people.filter(p=>p.group!=='associated-faculty'), faculty=people.filter(p=>p.group==='associated-faculty');
-const directorySections=[['current-members','Current members'],['associated-faculty','Associated Faculty'],['alumni','Alumni']];
+const directorySections=[['current-members','Current members'],['associated-faculty','Affiliated Faculty'],['alumni','Alumni']];
 const directoryNav='<nav class="directory-nav" aria-label="Member directory sections">'+directorySections.map(([id,label])=>link('#'+id,label)).join('')+'</nav>';
 const directorySection=([id,title],html)=>'<section aria-labelledby="'+id+'"><h2 class="directory-title" id="'+id+'">'+title+'</h2>'+html+'</section>';
-await page('/members/','Members','RAIR Lab members, associated faculty, and alumni.',heading('Members')+directoryNav+
+await page('/members/','Members','RAIR Lab members, affiliated faculty, and alumni.',heading('Members')+directoryNav+
  directorySection(directorySections[0],memberTable(current,'current-members'))+
  directorySection(directorySections[1],memberTable(faculty,'associated-faculty'))+
  directorySection(directorySections[2],fieldKey+degrees.map(d=>graduateList(alumni,d)).join(''))+'</div>');
 for(const p of people){
  const portrait=p.photo?'<img class="portrait" src="'+esc(p.photo)+'" alt="'+esc(p.name)+'">':'';
- const role=(p.group==='associated-faculty'?'Associated Faculty · ':'')+p.role;
+ const role=(p.group==='associated-faculty'?'Affiliated Faculty · ':'')+p.role;
  const source=p.profileSource?link(p.profileSource,p.group==='associated-faculty'?'RPI faculty profile':'RPI student profile'):link(sources.members,'April 2026 lab roster');
  const contacts=[p.contact&&link('mailto:'+p.contact,p.contact),p.url&&p.url!==p.profileSource&&link(p.url,'Personal homepage')].filter(Boolean);
  const contactSection=contacts.length?'<h2>Contact</h2>'+contacts.map(c=>'<p>'+c+'</p>').join(''):'';

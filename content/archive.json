@@ -27,25 +27,6 @@
       ]
     },
     {
-      "slug": "bram-van-heuveln",
-      "name": "Bram van Heuveln",
-      "role": "Assistant Director, RAIR Lab",
-      "interests": [
-        "Existential graphs",
-        "Busy beaver",
-        "Grid logic"
-      ],
-      "contact": "heuveb@rpi.edu",
-      "url": "https://homepages.hass.rpi.edu/heuveb/",
-      "photo": "/portraits/bram-van-heuveln.webp",
-      "photoSource": "https://web.archive.org/web/20240616070140id_/https://rair.cogsci.rpi.edu/files/2019/09/Bram_Headshot.jpg",
-      "rosterLink": "https://rair.cogsci.rpi.edu/members/faculty/bram-van-heuveln/",
-      "group": "associated-faculty",
-      "fields": [
-        "CogSci"
-      ]
-    },
-    {
       "slug": "james-oswald",
       "name": "James Oswald",
       "role": "Doctoral Student, Computer Science",
