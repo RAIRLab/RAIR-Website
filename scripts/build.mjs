@@ -65,7 +65,7 @@ ${route==='/'?'<details open class="landing-nav"><summary>Menu</summary>':''}<na
  const dir=path.join(dist,route);await mkdir(dir,{recursive:true});await writeFile(path.join(dir,'index.html'),html.replace(/((?:href|src)=")\/(?!\/)/g,'$1'+prefix));count++;
 }
 const ext='<svg class="ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M8.5 2.5h5v5M13.3 2.7 7 9M6.5 4H3v9h9v-3.5"/></svg>';
-const quick=[['/','RAIR Lab Homepage'],['https://kryten.mm.rpi.edu/selmerbringsjord.html','Prof. Bringsjord’s Homepage'],['https://github.com/RAIRLab','RAIR Lab GitHub'],['https://www.youtube.com/@rairlab7306','RAIR Lab YouTube']];
+const quick=[['/','RAIR Lab Homepage'],['https://rairlab.github.io/logic-group/','RPI Logic Group'],['https://kryten.mm.rpi.edu/selmerbringsjord.html','Prof. Bringsjord’s Homepage'],['https://github.com/RAIRLab','RAIR Lab GitHub'],['https://www.youtube.com/@rairlab7306','RAIR Lab YouTube']];
 const members=[['https://svn5.cs.rpi.edu/rair','RAIR Lab SVN Login'],['https://rpi.logicamodernapproach.com/studentSignIn','Hyperslate Login'],['https://github.com/RAIRLab/ShadowProver#readme','ShadowProver Installation']];
 function linkset(title,links){return '<details class="linkset" open><summary>'+title+'</summary><div class="resource-list">'+links.map(([u,t])=>'<a href="'+u+'"><span>'+t+'</span>'+(u==='/'?'':ext)+'</a>').join('')+'</div></details>'}
 const resources='<aside class="resources" aria-label="Lab links">'+linkset('Quick Links',quick)+linkset('For Members',members)+'</aside>';
