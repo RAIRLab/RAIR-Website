@@ -26,8 +26,9 @@ const link=(url,text)=>'<a href="'+esc(url)+'">'+esc(text)+'</a>';
 const full='Rensselaer Artificial Intelligence and Reasoning Laboratory';
 const structured=buildStructuredData({full,description:labDescription,people,alumni,publications,catalog,sponsorLogos,
  stories,mediaSources,sources,interestArticles:content.interestArticles});
-const previewNotice=process.env.RAIR_PREVIEW==='1'
- ? '<p class="preview-notice"><strong>Under construction.</strong> This is a preview of the redesigned RAIR Lab website.</p>'
+const showPreview=process.env.RAIR_PREVIEW==='1';
+const previewNotice=showPreview
+ ? '<div class="preview-notice"><p><strong>Under construction.</strong> This is a preview of the redesigned RAIR Lab website.</p><button class="preview-dismiss" type="button" aria-label="Dismiss under construction banner" hidden>×</button></div>'
  : '';
 function labWordmark(className){
  return ['light','white'].map(tone=>`<img class="${className} wordmark-${tone}" src="/brand/rair-wordmark${tone==='white'?'-white':''}.svg" width="290" height="92" alt="Rensselaer AI and Reasoning Lab">`).join('');
@@ -46,6 +47,7 @@ async function page(route,title,desc,body,section=route){
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark"><meta name="theme-color" content="#121518">
 <script src="/assets/theme.js"></script>
+${showPreview?'<script src="/assets/preview-notice.js"></script>':''}
 <meta name="description" content="${esc(desc)}"><title>${esc(title)} · RAIR Lab</title>
 <link rel="canonical" href="${esc(canonical)}">
 ${jsonLd(structured.graph(route,title,desc,crumbs))}
