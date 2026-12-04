@@ -1,7 +1,7 @@
 export function projectDirectory({sponsors,banner,projects}, logos, {esc,link}) {
   const sponsorMarks=banner.map(id=>{
-    const {file,width,height}=logos[id];
-    return '<li class="sponsor-cell" data-sponsor="'+esc(id)+'"><img src="/brand/sponsors/'+esc(file)+'" width="'+width+'" height="'+height+'" alt="'+esc(sponsors[id])+' ('+esc(id)+')"></li>';
+    const {file,width,height,website}=logos[id];
+    return '<li class="sponsor-cell" data-sponsor="'+esc(id)+'"><a href="'+esc(website)+'"><img src="/brand/sponsors/'+esc(file)+'" width="'+width+'" height="'+height+'" alt="'+esc(sponsors[id])+' ('+esc(id)+')"></a></li>';
   }).join('');
   const strip=`<section class="sponsor-banner" aria-labelledby="sponsor-heading">
     <div class="sponsor-bar"><h2 id="sponsor-heading">Past grant sponsors</h2>

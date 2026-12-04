@@ -238,9 +238,11 @@ h1,h2,h3,p{margin:0}h1{font-weight:550;font-size:clamp(2.65rem,5vw,4.7rem);line-
 .sponsor-toggle{display:inline-flex;align-items:center;gap:.45rem;min-height:2.55rem;padding:.25rem .65rem;border:1px solid var(--rule);border-radius:.3rem;background:var(--paper);color:var(--ink);font-size:.88rem}
 .sponsor-toggle::before{content:"";height:.8em;width:.5em;border-inline:2px solid currentColor}
 .sponsor-banner[data-scrolling="false"] .sponsor-toggle::before{border:0;border-block:.4em solid transparent;border-left:.6em solid currentColor;height:0;width:0}
-.sponsor-window{overflow:hidden;container-type:inline-size;background:#fff;margin-top:.5rem}
+.sponsor-window{overflow:clip;container-type:inline-size;background:#fff;margin-top:.5rem}
 .sponsor-list{list-style:none;padding:.55rem;margin:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center}
 .sponsor-cell{display:flex;align-items:center;justify-content:center;flex:0 1 13rem;max-width:100%;min-height:6.2rem;padding:.65rem 1rem}
+.sponsor-cell a{display:block;max-width:100%;border-radius:.2rem}
+.sponsor-cell a:focus-visible{outline:2px solid #1559af;outline-offset:4px}
 .sponsor-cell img{display:block;object-fit:contain;width:auto;height:auto;max-width:100%;max-height:4.5rem}
 .sponsor-cell[data-sponsor=IBM] img{width:7.3rem}
 .sponsor-cell[data-sponsor=ONR] img{max-height:5.6rem}
@@ -249,10 +251,14 @@ h1,h2,h3,p{margin:0}h1{font-weight:550;font-size:clamp(2.65rem,5vw,4.7rem);line-
 .sponsor-list[aria-hidden="true"]{display:none}
 @keyframes sponsor-scroll{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:no-preference){
-  .sponsor-banner[data-scrolling="true"] .sponsor-track{display:flex;width:max-content;animation:sponsor-scroll 44s linear infinite}
-  .sponsor-banner[data-scrolling="true"] .sponsor-list{display:flex;flex:none;flex-wrap:nowrap;min-width:100cqi;justify-content:space-around;padding:.3rem 0}
-  .sponsor-banner[data-scrolling="true"] .sponsor-cell{flex:none;width:13rem}
-  .sponsor-banner[data-scrolling="true"] .sponsor-cell[data-sponsor=AFOSR]{width:18rem}
+  /* Show the full list while tabbing so every focused link is visible. */
+  .sponsor-banner[data-scrolling="true"] .sponsor-window:not(:has(a:focus-visible)){
+    & .sponsor-track{display:flex;width:max-content;animation:sponsor-scroll 44s linear infinite}
+    & .sponsor-list{display:flex;flex:none;flex-wrap:nowrap;min-width:100cqi;justify-content:space-around;padding:.3rem 0}
+    & .sponsor-cell{flex:none;width:13rem}
+    & .sponsor-cell[data-sponsor=AFOSR]{width:18rem}
+    @media(hover:hover){&:hover .sponsor-track{animation-play-state:paused}}
+  }
 }
 @media(prefers-reduced-motion:reduce){.sponsor-toggle{display:none}}
 .grant-list>h2{display:flex;align-items:baseline;gap:.75rem;font-size:1.65rem;margin:0 0 1rem}

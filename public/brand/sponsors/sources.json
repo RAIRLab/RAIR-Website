@@ -1,42 +1,49 @@
 {
   "IBM": {
     "file": "ibm.png", "width": 720, "height": 268,
+    "website": "https://www.ibm.com/us-en",
     "source": "https://www.ibm.com/content/dam/worldwide-content/creative-assets/s-migr/ul/g/18/f9/ibm_logo_pos_blue60_rgb.png",
     "context": "https://www.ibm.com/us-en",
     "note": "IBM's positive blue eight-bar logo. Removed only transparent outer canvas; all artwork pixels are unchanged."
   },
   "ONR": {
     "file": "onr.png", "width": 800, "height": 441,
+    "website": "https://www.onr.navy.mil/about-onr",
     "source": "https://www.onr.navy.mil/assets/styles/cke_media_resize_large/public/2025-08/ONR-logo-trademark.png?itok=f8kyBGzD",
     "context": "https://www.onr.navy.mil/work-with-us/manage-your-award/manage-contract-award",
     "note": "Original ONR award acknowledgement artwork, including its financial-support notice."
   },
   "NSF": {
     "file": "nsf.png", "width": 299, "height": 300,
+    "website": "https://www.nsf.gov/",
     "source": "https://nsf-gov-resources.nsf.gov/styles/featured_content_tablet/s3/2023-10/NSF_Official_logo_Med_Res_600ppi_rectangle.png?itok=G01s-MfI",
     "context": "https://www.nsf.gov/policies/brand",
     "note": "Official full-color logo from NSF Brand Standards. Removed only transparent outer canvas."
   },
   "AFOSR": {
     "file": "afosr.png", "width": 582, "height": 144,
+    "website": "https://afresearchlab.com/air-force-office-of-scientific-research/",
     "source": "https://afresearchlab.com/wp-content/uploads/2024/10/Neuroscience-Fact-Sheet_v7.pdf#page=1",
     "context": "https://afresearchlab.com/air-force-office-of-scientific-research/",
     "note": "Original reverse directorate lockup, extracted with its transparency mask from the first page of AFOSR's Cognitive & Computational Neuroscience Program fact sheet."
   },
   "AFRL": {
     "file": "afrl.jpg", "width": 998, "height": 217,
+    "website": "https://afresearchlab.com/",
     "source": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2404/8347728/1000w_q95.jpg",
     "context": "https://www.dvidshub.net/image/8347728/afrl-primary-logos",
     "note": "Unmodified blue AFRL logo with the full laboratory name, released by Air Force Research Laboratory via DVIDS."
   },
   "DTO": {
     "file": "dto.png", "width": 396, "height": 264,
+    "website": "https://www.iarpa.gov/who-we-are/history",
     "source": "https://pdfs.semanticscholar.org/f4e7/2611e33534066614fa26de67417dbc5f29a8.pdf#page=1",
     "context": "https://aclanthology.org/W06-3000.pdf#page=9",
     "note": "Original star-ring mark extracted from the title slide of DTO program manager Heather McCallum-Bayliss's June 2006 invited talk."
   },
   "ARDA": {
     "file": "arda.png", "width": 191, "height": 58,
+    "website": "https://www.iarpa.gov/podcast?ep=iarpa-retrospective-lessons-learned-from-10-years-of-iarpa-hard-problems-with-former-director-dr-jason-matheny-part-2#:~:text=ARDA%20became%20the%20Disruptive%20Technology%20Office",
     "source": "https://pdfs.semanticscholar.org/f4e7/2611e33534066614fa26de67417dbc5f29a8.pdf#page=1",
     "context": "https://cse.buffalo.edu/caeiae/skm2004/presentation_slides/B-Sessions/5B-01-delzoppo/5B-01-delzoppoC010305.pdf#page=19",
     "note": "Original gold wordmark extracted from the same title slide. A 2004 grant acknowledgement slide confirms the mark was used for ARDA on its own."

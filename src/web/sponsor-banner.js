@@ -3,9 +3,10 @@ const track=banner.querySelector('.sponsor-track');
 const toggle=banner.querySelector('.sponsor-toggle');
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 
-// Only the original list is announced. The duplicate completes the visual loop.
+// The duplicate stays clickable but out of the tab order and accessibility tree.
 const copy=track.firstElementChild.cloneNode(true);
 copy.setAttribute('aria-hidden','true');
+for(const link of copy.querySelectorAll('a')) link.tabIndex=-1;
 track.append(copy);
 
 let paused=false;
