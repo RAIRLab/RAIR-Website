@@ -9,6 +9,10 @@
     "DTO": "Disruptive Technology Office",
     "ARDA": "Advanced Research and Development Activity"
   },
+  "sponsorLabels": {
+    "DTO": "IARPA",
+    "ARDA": "IARPA"
+  },
   "banner": [
     "IBM",
     "ONR",
