@@ -119,6 +119,21 @@
       "fields": [
         "CogSci"
       ]
+    },
+    {
+      "slug": "calvin-pugmire",
+      "name": "Calvin Pugmire",
+      "role": "Doctoral Student, Cognitive Science",
+      "interests": [
+        "Cognitive architectures",
+        "CLARION",
+        "Artificial intelligence"
+      ],
+      "profileSource": "https://hass.rpi.edu/people/calvin-pugmire",
+      "photo": "/portraits/calvin-pugmire.webp",
+      "fields": [
+        "CogSci"
+      ]
     }
   ],
   "projects": [
@@ -174,6 +189,8 @@
     "Large language models": "Large language model",
     "Vision–language–action models": "Vision–language–action model",
     "Human factors": "Ergonomics",
-    "Human reasoning": "Psychology of reasoning"
+    "Human reasoning": "Psychology of reasoning",
+    "Cognitive architectures": "Cognitive architecture",
+    "CLARION": "CLARION (cognitive architecture)"
   }
 }
