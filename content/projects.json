@@ -35,6 +35,16 @@
           "label": "Grant description",
           "url": "https://kryten.mm.rpi.edu/scb_vitae_110126.pdf#page=51"
         }
+      ],
+      "team": [
+        {
+          "name": "James Oswald",
+          "role": "Researcher"
+        },
+        {
+          "name": "Selmer Bringsjord",
+          "role": "RPI project lead"
+        }
       ]
     },
     {
@@ -59,6 +69,16 @@
           "label": "ONR teammate award",
           "url": "https://www.usaspending.gov/award/ASST_NON_N000142212201_097/"
         }
+      ],
+      "team": [
+        {
+          "name": "John Slowik",
+          "role": "RAIR project lead"
+        },
+        {
+          "name": "Selmer Bringsjord",
+          "role": "Principal investigator"
+        }
       ]
     },
     {
@@ -72,11 +92,23 @@
       "links": [
         {
           "label": "Research paper",
-          "url": "https://kryten.mm.rpi.edu/Bringsjord_etal_AutomatedArgumentAdjudication.pdf#page=18"
+          "url": "https://kryten.mm.rpi.edu/Bringsjord_etal_AutomatedArgumentAdjudication.pdf#page=18",
+          "publication": "https://doi.org/10.1515/pjbr-2021-0009"
         },
         {
           "label": "Award N000141912558",
           "url": "https://www.usaspending.gov/award/ASST_NON_N000141912558_097/"
+        }
+      ],
+      "team": [
+        {
+          "name": "Selmer Bringsjord"
+        },
+        {
+          "name": "Michael Giancola"
+        },
+        {
+          "name": "Naveen Sundar Govindarajulu"
         }
       ]
     },
@@ -101,6 +133,19 @@
           "label": "AFOSR follow-on award",
           "url": "https://www.usaspending.gov/award/ASST_NON_FA95501710191_097/"
         }
+      ],
+      "team": [
+        {
+          "name": "John Licato",
+          "role": "Original graduate team lead"
+        },
+        {
+          "name": "Atriya Sen",
+          "role": "Phase 2 graduate team lead"
+        },
+        {
+          "name": "Michael Giancola"
+        }
       ]
     },
     {
@@ -119,6 +164,14 @@
         {
           "label": "Award N000141712115",
           "url": "https://www.usaspending.gov/award/ASST_NON_N000141712115_097/"
+        }
+      ],
+      "team": [
+        {
+          "name": "Selmer Bringsjord"
+        },
+        {
+          "name": "Naveen Sundar Govindarajulu"
         }
       ]
     },
@@ -143,6 +196,20 @@
           "label": "ONR continuation",
           "url": "https://www.usaspending.gov/award/ASST_NON_N000141612278_097/"
         }
+      ],
+      "team": [
+        {
+          "name": "John Licato"
+        },
+        {
+          "name": "Naveen Sundar Govindarajulu"
+        },
+        {
+          "name": "Rikhiya Ghosh"
+        },
+        {
+          "name": "Atriya Sen"
+        }
       ]
     },
     {
@@ -156,11 +223,20 @@
       "links": [
         {
           "label": "Watson paper",
-          "url": "https://kryten.mm.rpi.edu/SB_NSG_Watson_Leibniz_PT-AI_061414.pdf#page=1"
+          "url": "https://kryten.mm.rpi.edu/SB_NSG_Watson_Leibniz_PT-AI_061414.pdf#page=1",
+          "publication": "https://doi.org/10.1007/978-3-319-26485-1_12"
         },
         {
           "label": "RPI announcement",
           "url": "https://news.rpi.edu/luwakkey/3126"
+        }
+      ],
+      "team": [
+        {
+          "name": "Selmer Bringsjord"
+        },
+        {
+          "name": "Naveen Sundar Govindarajulu"
         }
       ]
     },
@@ -175,11 +251,23 @@
       "links": [
         {
           "label": "Architecture paper",
-          "url": "https://kryten.mm.rpi.edu/JL_RS_SB_hybrid_IJCNN2014_012014.pdf#page=1"
+          "url": "https://kryten.mm.rpi.edu/JL_RS_SB_hybrid_IJCNN2014_012014.pdf#page=1",
+          "publication": "https://doi.org/10.1109/IJCNN.2014.6889895"
         },
         {
           "label": "Award N000141310342",
           "url": "https://www.usaspending.gov/award/ASST_NON_N000141310342_097/"
+        }
+      ],
+      "team": [
+        {
+          "name": "John Licato"
+        },
+        {
+          "name": "Ron Sun"
+        },
+        {
+          "name": "Selmer Bringsjord"
         }
       ]
     },
@@ -195,6 +283,22 @@
         {
           "label": "Project kickoff",
           "url": "https://kryten.mm.rpi.edu/PRES/AKRRIV_ARIVA_KICK/RL_ARIVA_AKRRIV_kickoff_prez_102606.pdf#page=1"
+        }
+      ],
+      "team": [
+        {
+          "name": "Andrew Shilliday",
+          "role": "Software developer"
+        },
+        {
+          "name": "Joshua Taylor",
+          "role": "Software developer"
+        },
+        {
+          "name": "Micah Clark"
+        },
+        {
+          "name": "Trevor Housten"
         }
       ]
     },
@@ -215,6 +319,17 @@
           "label": "Grant description",
           "url": "https://kryten.mm.rpi.edu/scb_vitae_110126.pdf#page=53"
         }
+      ],
+      "team": [
+        {
+          "name": "Yingrui Yang"
+        },
+        {
+          "name": "Selmer Bringsjord"
+        },
+        {
+          "name": "Konstantine Arkoudas"
+        }
       ]
     },
     {
@@ -228,11 +343,26 @@
       "links": [
         {
           "label": "Busy beaver paper",
-          "url": "https://homepages.hass.rpi.edu/heuveb/research/BB/downloads/superpaper.pdf#page=1"
+          "url": "https://homepages.hass.rpi.edu/heuveb/research/BB/downloads/superpaper.pdf#page=1",
+          "publication": "https://doi.org/10.1016/j.amc.2005.09.071"
         },
         {
           "label": "NSF award 0323324",
           "url": "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=0323324"
+        }
+      ],
+      "team": [
+        {
+          "name": "Owen Kellett"
+        },
+        {
+          "name": "Bram van Heuveln"
+        },
+        {
+          "name": "Kyle Ross"
+        },
+        {
+          "name": "Selmer Bringsjord"
         }
       ]
     },
@@ -249,6 +379,16 @@
           "label": "Slate presentation",
           "url": "https://kryten.mm.rpi.edu/PRES/PNNL0805/sb_pnnlprez_080805.pdf#page=1"
         }
+      ],
+      "team": [
+        {
+          "name": "Andrew Shilliday",
+          "role": "Lead developer of Slate"
+        },
+        {
+          "name": "Joshua Taylor",
+          "role": "Lead developer of Slate"
+        }
       ]
     },
     {
@@ -263,6 +403,17 @@
         {
           "label": "IKRIS report",
           "url": "https://www.jfsowa.com/ikl/IKLmitre2.pdf#page=7"
+        }
+      ],
+      "team": [
+        {
+          "name": "Selmer Bringsjord"
+        },
+        {
+          "name": "Andrew Shilliday"
+        },
+        {
+          "name": "Joshua Taylor"
         }
       ]
     }

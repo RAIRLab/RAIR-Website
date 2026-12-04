@@ -55,13 +55,14 @@ export const degrees = ['PhD', 'MS', 'BS', 'Other'];
 export function readAlumni(markdown) {
   return readTables(markdown, 'alumni.md', ['Year', 'Name', 'Field', 'Organization', 'Job title'], h => degrees.includes(h),
     (degree, [year, cell, field, employer, title], fail) => {
-      if (year && !/^\d{4}$/.test(year)) fail('Expected a four-digit graduation year or a blank');
+      if (year && !/^\d{4}(?: \(expected\))?$/.test(year)) fail('Expected a four-digit graduation year, optionally followed by (expected), or a blank');
       const codes = field ? field.split(',').map(code => code.trim()) : [];
       if (codes.some(code => !Object.hasOwn(fields, code))) fail('Field must be CS, CogSci, or blank');
       const {label: name, url} = linkedLabel(cell, fail);
       const slug = name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '');
       const organization = employer ? linkedLabel(employer, fail) : null;
-      return {degree, year: year ? Number(year) : null, name, slug, url, fields: codes, organization, title};
+      return {degree, year: year ? Number(year.slice(0, 4)) : null, ...(year.endsWith('(expected)') ? {expected: true} : {}),
+        name, slug, url, fields: codes, organization, title};
     });
 }
 

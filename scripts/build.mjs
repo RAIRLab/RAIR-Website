@@ -4,8 +4,11 @@ import path from 'node:path';
 import {graduateList} from './alumni.mjs';
 import {fieldKey} from './fields.mjs';
 import {degrees,readAlumni,readPublications} from './content-tables.mjs';
+import {renderMedia} from './media.mjs';
 import {proofPanel} from './proof-panel.mjs';
 import {projectDirectory} from './projects.mjs';
+import {publicationAnchor} from './publication-schema.mjs';
+import {buildStructuredData,jsonLd,orcidUrl,topicUrl} from './structured-data.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url)),dist=path.join(root,'dist');
 const content=JSON.parse(await readFile(path.join(root,'content/archive.json'),'utf8'));
@@ -14,9 +17,15 @@ const catalog=JSON.parse(await readFile(path.join(root,'content/projects.json'),
 const sponsorLogos=JSON.parse(await readFile(path.join(root,'public/brand/sponsors/sources.json'),'utf8'));
 const alumni=readAlumni(await readFile(path.join(root,'content/alumni.md'),'utf8'));
 const publications=readPublications(await readFile(path.join(root,'content/publications.md'),'utf8'));
+const stories=JSON.parse(await readFile(path.join(root,'content/media.json'),'utf8'));
+const mediaSources=JSON.parse(await readFile(path.join(root,'public/media/sources.json'),'utf8'));
+const facts=await readFile(path.join(root,'public/press/lab-facts.txt'),'utf8');
+const labDescription=facts.trim().split(/\r?\n\s*\r?\n/)[1];
 const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const link=(url,text)=>'<a href="'+esc(url)+'">'+esc(text)+'</a>';
 const full='Rensselaer Artificial Intelligence and Reasoning Laboratory';
+const structured=buildStructuredData({full,description:labDescription,people,alumni,publications,catalog,sponsorLogos,
+ stories,mediaSources,sources,interestArticles:content.interestArticles});
 const previewNotice=process.env.RAIR_PREVIEW==='1'
  ? '<p class="preview-notice"><strong>Under construction.</strong> This is a preview of the redesigned RAIR Lab website.</p>'
  : '';
@@ -30,12 +39,16 @@ async function page(route,title,desc,body,section=route){
  const depth=route.split('/').filter(Boolean).length,prefix=depth?'../'.repeat(depth):'./';
  const titleTag=route==='/'?'h1':'span';
  const menu=nav.map(([url,label])=>'<a href="'+url+'"'+(section===url?' aria-current="'+(route===url?'page':'location')+'"':'')+'>'+esc(label)+'</a>').join('');
+ const crumbs=route==='/'?[nav[0]]:[nav[0],...nav.filter(([url])=>url!=='/'&&url!==route&&url===section),[route,title]];
+ const canonical=structured.url(route);
  const html=`<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark"><meta name="theme-color" content="#121518">
 <script src="/assets/theme.js"></script>
 <meta name="description" content="${esc(desc)}"><title>${esc(title)} · RAIR Lab</title>
+<link rel="canonical" href="${esc(canonical)}">
+${jsonLd(structured.graph(route,title,desc,crumbs))}
 <link rel="icon" href="/brand/rair-avatar.png" type="image/png"><link rel="stylesheet" href="/site.css">
 </head><body${route==='/'?' class="landing"':''}>
 <a class="skip" href="#main">Skip to content</a>
@@ -76,10 +89,7 @@ function heading(title,desc,parent){return '<div class="inside"><div class="crum
 const guide=await readFile(path.join(root,'content/proof-guide.html'),'utf8');
 await page('/natural-deduction/','Graphical Natural Deduction', 'Read a natural deduction proof in one step, follow the live proof search, and explore RAIR Lab’s Slate family.',heading('Graphical Natural Deduction')+guide+'</div>','/');
 function interestLinks(topics){
- return topics.map(topic=>{
-  const article=content.interestArticles[topic]??topic;
-  return link('https://en.wikipedia.org/wiki/'+encodeURIComponent(article.replaceAll(' ','_')),topic);
- }).join(', ');
+ return topics.map(topic=>link(topicUrl(topic,content.interestArticles),topic)).join(', ');
 }
 function memberTable(members,headingId){
  const rows=members.map(p=>{
@@ -99,8 +109,9 @@ await page('/members/','Members','RAIR Lab members, affiliated faculty, and alum
 for(const p of people){
  const portrait=p.photo?'<img class="portrait" src="'+esc(p.photo)+'" alt="'+esc(p.name)+'">':'';
  const role=(p.group==='associated-faculty'?'Affiliated Faculty · ':'')+p.role;
- const source=p.profileSource?link(p.profileSource,p.group==='associated-faculty'?'RPI faculty profile':'RPI student profile'):link(sources.members,'April 2026 lab roster');
- const contacts=[p.contact&&link('mailto:'+p.contact,p.contact),p.url&&p.url!==p.profileSource&&link(p.url,'Personal homepage')].filter(Boolean);
+ const source=p.profileSource?link(p.profileSource,p.role.startsWith('Doctoral Student')?'RPI student profile':'RPI faculty profile'):link(sources.members,'April 2026 lab roster');
+ const contacts=[p.contact&&link('mailto:'+p.contact,p.contact),p.url&&p.url!==p.profileSource&&link(p.url,'Personal homepage'),
+  p.orcid&&link(orcidUrl(p.orcid),'ORCID: '+p.orcid)].filter(Boolean);
  const contactSection=contacts.length?'<h2>Contact</h2>'+contacts.map(c=>'<p>'+c+'</p>').join(''):'';
  await page('/members/'+p.slug+'/',p.name,p.name+' — '+p.interests.join(', '),heading(p.name,role,['/members/','Members'])+'<div class="profile-grid">'+portrait+'<div class="copy"><h2>Research interests</h2><p>'+interestLinks(p.interests)+'</p>'+contactSection+'</div></div><p class="sources">Source: '+source+(p.photoSource?' · '+link(p.photoSource,'Portrait source'):'')+'</p></div>','/members/');
 }
@@ -109,7 +120,9 @@ async function movedPage(route, destination, label, keepHash=false){
  const dir=path.join(dist,route),fallback=destination.split('#')[1];
  const target=keepHash?JSON.stringify(destination.split('#')[0])+'+(location.hash||'+JSON.stringify('#'+fallback)+')':JSON.stringify(destination);
  await mkdir(dir,{recursive:true});
- await writeFile(path.join(dir,'index.html'),'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>'+esc(label)+' · RAIR Lab</title><script>location.replace('+target+')</script><meta http-equiv="refresh" content="0;url='+esc(destination)+'"></head><body><p>'+link(destination,label)+'</p></body></html>');
+ const canonical=new URL(destination,structured.url('/'+route+'/'));
+ canonical.hash='';
+ await writeFile(path.join(dir,'index.html'),'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>'+esc(label)+' · RAIR Lab</title><link rel="canonical" href="'+esc(canonical.href)+'"><script>location.replace('+target+')</script><meta http-equiv="refresh" content="0;url='+esc(destination)+'"></head><body><p>'+link(destination,label)+'</p></body></html>');
 }
 await movedPage('alumni','../members/#alumni','View alumni on the Members page',true);
 await movedPage('members/brandon-rozek','../#brandon-rozek','Brandon Rozek in the alumni directory');
@@ -118,22 +131,16 @@ const years=[...new Set(publications.map(p=>p.year))].sort((a,b)=>b-a);
 const yearLinks='<nav class="publication-years" aria-label="Publication years">'+years.map(y=>link('#year-'+y,y)).join('')+'</nav>';
 function citation(p){
  const title=p.url?link(p.url,p.title):esc(p.title);
- return '<li><h3>'+title+'</h3><p>'+esc(p.authors)+'</p><p class="venue">'+esc(p.venue)+'</p></li>';
+ return '<li id="'+esc(publicationAnchor(p))+'"><h3>'+title+'</h3><p>'+esc(p.authors)+'</p><p class="venue">'+esc(p.venue)+'</p></li>';
 }
 const bibliography=years.map(y=>'<section class="publication-year" aria-labelledby="year-'+y+'"><h2 id="year-'+y+'">'+y+'</h2><ul>'+publications.filter(p=>p.year===y).map(citation).join('')+'</ul></section>').join('');
-await page('/publications/','Publications','RAIR Lab publications by year, with authors, venues, and links.',heading('Publications')+yearLinks+bibliography+'</div>');
+await page('/publications/','Publications','RAIR Lab publications by year, with authors, venues, and links.',heading('Publications')+yearLinks+'<div id="bibliography">'+bibliography+'</div></div>');
 await page('/projects/','Projects','RAIR Lab research projects in automated reasoning, robot cognition, and machine learning, with past sponsors and grant records.',
  heading('Projects')+projectDirectory(catalog,sponsorLogos,{esc,link})+'<p class="sources">Earlier project pages: '+link(sources.projects,'RAIR Lab archive')+'</p></div>');
-const {stockPhotos}=JSON.parse(await readFile(path.join(root,'public/media/sources.json'),'utf8'));
-const media=(await readFile(path.join(root,'content/media.html'),'utf8')).replace(/\{\{stock-photo:([\w-]+)\}\}/g,(_,key)=>{
- const photo=stockPhotos[key];
- if(!photo)throw new Error('Unknown stock photo: '+key);
- return '<img src="/media/stock/'+key+'.webp" width="576" height="360" loading="lazy" alt="Stock photo: '+esc(photo.alt)+'">';
-});
+const media=renderMedia(stories,mediaSources,{esc,link});
 await page('/media/','Media','Interviews and talks by Selmer Bringsjord, plus documentary clips, radio, and reporting on RAIR Lab research.',heading('Media')+media+'</div>');
 const press=await readFile(path.join(root,'content/press-kit.html'),'utf8');
-const facts=await readFile(path.join(root,'public/press/lab-facts.txt'),'utf8');
-await page('/media/press-kit/','Press Kit','RAIR Lab fact sheet, logos, and interview contacts.',heading('Press Kit',null,['/media/','Media'])+press.replace('{{WORDMARK}}',labWordmark('press-logo')).replace('{{LAB_DESCRIPTION}}',esc(facts.trim().split(/\r?\n\s*\r?\n/)[1]))+'</div>','/media/');
+await page('/media/press-kit/','Press Kit','RAIR Lab fact sheet, logos, and interview contacts.',heading('Press Kit',null,['/media/','Media'])+press.replace('{{WORDMARK}}',labWordmark('press-logo')).replace('{{LAB_DESCRIPTION}}',esc(labDescription))+'</div>','/media/');
 await movedPage('in-the-media','../media/','Media');
 await movedPage('in-the-media/robotic-consciousness-feeling-and-reasoning-like-a-human','../../media/#robotic-consciousness','Documentary and clips');
 await movedPage('press-kit','../media/press-kit/','Press Kit');

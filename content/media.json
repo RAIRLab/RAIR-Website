@@ -1,0 +1,531 @@
+[
+  {
+    "id": "inside-artificial-minds",
+    "type": "Article",
+    "title": "Inside Artificial Minds",
+    "url": "https://www.theatlantic.com/sponsored/rpi-2026/inside-artificial-minds/4100/",
+    "genre": "Q&A",
+    "byline": "Q&A · The Atlantic’s Re:think studio",
+    "date": "2026-05-07",
+    "description": "What would count as evidence that an AI is conscious? Bringsjord describes three ways to approach the question, including looking inside a system for structures that represent what it knows, believes, or intends.",
+    "publisher": "The Atlantic’s Re:think studio",
+    "people": [
+      "Selmer Bringsjord"
+    ],
+    "image": {
+      "path": "/media/inside-artificial-minds.webp",
+      "width": 430,
+      "height": 430
+    },
+    "keywords": [
+      "AI consciousness"
+    ]
+  },
+  {
+    "id": "brainfacts-creativity",
+    "type": "Article",
+    "title": "Can AI Truly Match Human Creativity?",
+    "url": "https://www.brainfacts.org/neuroscience-in-society/the-arts-and-the-brain/2025/can-ai-truly-match-human-creativity-081325",
+    "genre": "Science feature",
+    "byline": "Science feature · BrainFacts",
+    "date": "2025-08-13",
+    "description": "Bringsjord explains why a language model can score well on a creativity test and still fall short of the Lovelace Test he helped devise.",
+    "publisher": "BrainFacts",
+    "people": [
+      "Selmer Bringsjord"
+    ],
+    "stockPhoto": "paint-palette",
+    "keywords": [
+      "AI creativity",
+      "Lovelace Test"
+    ]
+  },
+  {
+    "id": "wonder-conference",
+    "type": "VideoObject",
+    "title": "Can AI Without a Body Be Truly Intelligent?",
+    "url": "https://www.youtube.com/watch?v=cD83632kkGc",
+    "genre": "Talk",
+    "byline": "Wonder Conference",
+    "date": "2024-08-03",
+    "description": "In this talk in Rochester, Minnesota, Bringsjord asks whether an AI needs a body to think as humans do.",
+    "dateKind": "event",
+    "image": {
+      "path": "/portraits/selmer-bringsjord.webp",
+      "width": 360,
+      "height": 239,
+      "alt": "Selmer Bringsjord",
+      "lazy": true
+    },
+    "uploadDate": "2025-05-23",
+    "event": {
+      "name": "Wonder Conference",
+      "location": "Rochester, Minnesota"
+    },
+    "keywords": [
+      "Embodied intelligence"
+    ]
+  },
+  {
+    "id": "wsj-lovelace",
+    "type": "OpinionNewsArticle",
+    "title": "No, AI Machines Can’t Think",
+    "url": "https://www.wsj.com/opinion/no-ai-machines-cant-think-and-arent-going-to-kill-us-all-c6942878",
+    "genre": "Opinion column",
+    "byline": "Opinion column · The Wall Street Journal",
+    "date": "2024-01-07",
+    "description": "Andy Kessler cites the Lovelace Test, proposed by Bringsjord, Paul Bello, and David Ferrucci, in a column on what winning a game or passing as human tells us about a machine.",
+    "publisher": "The Wall Street Journal",
+    "authors": [
+      "Andy Kessler"
+    ],
+    "people": [
+      "Selmer Bringsjord",
+      "Paul Bello",
+      "David Ferrucci"
+    ],
+    "stockPhoto": "mechanical-calculator",
+    "keywords": [
+      "Lovelace Test"
+    ]
+  },
+  {
+    "id": "post-ai-poetry",
+    "type": "Article",
+    "title": "Does an AI poet actually have a soul?",
+    "url": "https://www.washingtonpost.com/books/2023/08/05/i-am-code-davinci-002-ai-poems/",
+    "genre": "Book excerpt",
+    "byline": "Book excerpt · The Washington Post",
+    "date": "2023-08-05",
+    "description": "Josh Morgenthau sent Bringsjord poems written by a language model. Bringsjord describes what he liked about them and what he would want to know about the prompts and training before judging their originality.",
+    "publisher": "The Washington Post",
+    "people": [
+      "Selmer Bringsjord",
+      "Josh Morgenthau"
+    ],
+    "stockPhoto": "fountain-pen",
+    "keywords": [
+      "AI poetry",
+      "Creativity"
+    ]
+  },
+  {
+    "id": "times-union-robots",
+    "type": "NewsArticle",
+    "title": "Humans of 2022! Can AI robots be good, evil or have a soul?",
+    "url": "https://www.timesunion.com/news/article/Humans-of-2022-AI-robots-are-brilliant-can-they-16742741.php",
+    "genre": "Conversation",
+    "byline": "Conversation · Times Union · Updated ",
+    "date": "2022-01-15",
+    "description": "Over dinner with reporter Lynda Edwards, Bringsjord and fellow RPI researcher Jim Hendler discuss how they would recognize free will or a capacity for moral judgment in a robot.",
+    "dateKind": "modified",
+    "publisher": "Times Union",
+    "authors": [
+      "Lynda Edwards"
+    ],
+    "people": [
+      "Selmer Bringsjord",
+      "Jim Hendler"
+    ],
+    "stockPhoto": "robot",
+    "keywords": [
+      "Robot ethics",
+      "Free will"
+    ]
+  },
+  {
+    "id": "robotic-consciousness",
+    "type": "VideoObject",
+    "title": "Robotic Consciousness: Feeling and Reasoning Like a Human",
+    "url": "https://www.youtube.com/watch?v=51nW2PqQFjY",
+    "genre": "Documentary",
+    "byline": "Documentary · Teletrece (T13)",
+    "date": "2021",
+    "description": "Selmer Bringsjord and Michael Giancola discuss what it would mean for a robot to reason, want something, or recognize itself. The film aired in Spanish as Conciencia robótica: Sentir y razonar como humano.",
+    "citedTitles": [
+      {
+        "title": "Conciencia robótica: Sentir y razonar como humano",
+        "language": "es"
+      }
+    ],
+    "publisher": "Teletrece (T13)",
+    "people": [
+      "Selmer Bringsjord",
+      "Michael Giancola"
+    ],
+    "image": {
+      "path": "/media/robotic-consciousness.webp",
+      "width": 600,
+      "height": 338
+    },
+    "clips": [
+      {
+        "name": "The role of logic in AI",
+        "start": 190,
+        "end": 222
+      },
+      {
+        "name": "Can an AI have desires?",
+        "start": 234,
+        "end": 273
+      },
+      {
+        "name": "Simulating reasoning to prevent a shooting",
+        "start": 318,
+        "end": 399
+      },
+      {
+        "name": "Testing a robot’s self-awareness",
+        "start": 454,
+        "end": 519
+      }
+    ],
+    "alternateName": "Conciencia robótica: Sentir y razonar como humano",
+    "language": "es",
+    "keywords": [
+      "Robot consciousness",
+      "Logic in AI",
+      "Self-awareness"
+    ]
+  },
+  {
+    "id": "academic-minute",
+    "type": "AudioObject",
+    "title": "Selmer Bringsjord on ethical AI",
+    "url": "https://academicminute.org/2021/03/selmer-bringsjord-rensselaer-polytechnic-institute-ethical-a-i/",
+    "genre": "Radio",
+    "byline": "Radio · The Academic Minute",
+    "date": "2021-03-22",
+    "description": "Bringsjord discusses the ethical questions raised by using artificial intelligence in weapons. The episode page includes the recording and transcript.",
+    "publisher": "The Academic Minute",
+    "image": {
+      "path": "/media/academic-minute.webp",
+      "width": 573,
+      "height": 430,
+      "lazy": true
+    },
+    "participants": [
+      "Selmer Bringsjord"
+    ],
+    "keywords": [
+      "AI ethics"
+    ],
+    "contentUrl": "https://academicminute.org/wp-content/uploads/2021/03/03-22-21-RPI-Ethical-A.I..mp3",
+    "encodingFormat": "audio/mpeg"
+  },
+  {
+    "id": "durip-robots",
+    "type": "NewsArticle",
+    "title": "RAIR receives a DURIP equipment award",
+    "url": "https://www.defense.gov/Newsroom/Releases/Release/Article/2430566/dod-awards-50-million-in-university-research-equipment-awards/",
+    "genre": "Grant announcement",
+    "byline": "Grant announcement · U.S. Department of Defense",
+    "date": "2020",
+    "description": "The Defense University Research Instrumentation Program selected the lab’s proposal for equipment to help robots answer questions about what they see and manipulate objects in small environments.",
+    "publisher": "U.S. Department of Defense",
+    "image": {
+      "path": "/media/durip-robots.webp",
+      "width": 600,
+      "height": 410,
+      "lazy": true
+    },
+    "links": [
+      {
+        "url": "https://media.defense.gov/2020/Dec/01/2002543787/-1/-1/0/FY21-DURIP-SELECTIONS-FOR-PRESS-RELEASE-FINAL-20-NOV.PDF",
+        "name": "Full award list (PDF)"
+      },
+      {
+        "url": "/projects/#peri-2",
+        "name": "About PERI.2"
+      }
+    ],
+    "projects": [
+      "peri-2"
+    ],
+    "keywords": [
+      "Robot perception",
+      "Visual question answering"
+    ]
+  },
+  {
+    "id": "alumni-magazine",
+    "type": "Article",
+    "title": "Delving Deep Into Artificial Intelligence",
+    "url": "https://magazine.rpi.edu/feature/delving-deep-into-artificial-intelligence",
+    "genre": "Feature",
+    "byline": "Feature · Rensselaer Alumni Magazine",
+    "date": "2019",
+    "description": "Rensselaer’s alumni magazine visits the lab as part of a feature on AI research at the institute. Bringsjord describes how the team uses robots to study reasoning and the human mind.",
+    "dateLabel": "Spring 2019",
+    "publisher": "Rensselaer Alumni Magazine",
+    "people": [
+      "Selmer Bringsjord"
+    ],
+    "image": {
+      "path": "/media/alumni-magazine.webp",
+      "width": 600,
+      "height": 400,
+      "lazy": true
+    },
+    "keywords": [
+      "AI research",
+      "Robot reasoning"
+    ]
+  },
+  {
+    "id": "scientific-american-film",
+    "type": "Article",
+    "title": "Ghost in the Sell: Hollywood’s Mischievous Vision of AI",
+    "url": "https://www.scientificamerican.com/article/ghost-in-the-sell-hollywood-rsquo-s-mischievous-vision-of-ai/",
+    "genre": "Expert commentary",
+    "byline": "Expert commentary · Scientific American",
+    "date": "2017-03-30",
+    "description": "Asked which film got AI right, Bringsjord picks Blade Runner and its replicants: how would you tell a machine from a person if both behaved the same way?",
+    "citedTitles": [
+      {
+        "title": "Blade Runner"
+      }
+    ],
+    "publisher": "Scientific American",
+    "people": [
+      "Selmer Bringsjord"
+    ],
+    "stockPhoto": "film-reels",
+    "keywords": [
+      "AI in cinema",
+      "Artificial intelligence"
+    ]
+  },
+  {
+    "id": "vice-black-boxes",
+    "type": "Article",
+    "title": "When AI Goes Wrong, We Won’t Be Able to Ask It Why",
+    "url": "https://www.vice.com/en/article/ai-deep-learning-ethics-right-to-explanation/",
+    "genre": "Expert commentary",
+    "byline": "Expert commentary · VICE · Motherboard",
+    "date": "2016-07-06",
+    "description": "Bringsjord discusses what happens when people affected by an automated decision ask for a reason and the system can’t give them one.",
+    "publisher": "VICE",
+    "people": [
+      "Selmer Bringsjord"
+    ],
+    "stockPhoto": "circuit-board",
+    "periodical": "Motherboard",
+    "keywords": [
+      "Explainable AI",
+      "Automated decisions"
+    ]
+  },
+  {
+    "id": "tedx-limassol",
+    "type": "VideoObject",
+    "title": "Could a Robot Be a Bona Fide Hero?",
+    "url": "https://www.youtube.com/watch?v=2Y5eC9Vp5Do",
+    "genre": "TEDx talk",
+    "byline": "TEDx talk · TEDxLimassol, Cyprus",
+    "date": "2015-10-03",
+    "description": "If a self-driving car sacrifices itself to save a person, has it done something heroic? Bringsjord argues that even a machine designed to make that sacrifice falls short of human heroism.",
+    "dateKind": "event",
+    "image": {
+      "path": "/media/tedx-limassol.webp",
+      "width": 480,
+      "height": 360,
+      "lazy": true
+    },
+    "event": {
+      "name": "TEDxLimassol",
+      "location": "Limassol, Cyprus"
+    },
+    "keywords": [
+      "Robot ethics",
+      "Heroism"
+    ]
+  },
+  {
+    "id": "independent-robot-puzzle",
+    "type": "NewsArticle",
+    "title": "A robot has passed a self-awareness test",
+    "url": "https://www.independent.co.uk/tech/a-robot-has-passed-the-selfawareness-test-10395895.html",
+    "genre": "Research coverage",
+    "byline": "Research coverage · The Independent",
+    "date": "2015-07-20",
+    "description": "Two of three robots had been silenced. Asked which one could still speak, the third robot answered that it didn’t know, heard its own voice, and corrected its answer.",
+    "publisher": "The Independent",
+    "people": [
+      "Selmer Bringsjord"
+    ],
+    "stockPhoto": "robot-toy",
+    "keywords": [
+      "Robot self-awareness"
+    ]
+  },
+  {
+    "id": "wired-robot-ethics",
+    "type": "NewsArticle",
+    "title": "US Navy funds morality lessons for robots",
+    "url": "https://www.wired.com/story/robo-ethics/",
+    "genre": "Research coverage",
+    "byline": "Research coverage · WIRED",
+    "date": "2014-05-14",
+    "description": "Should a robotic medic interrupt one patient’s trip to help another? WIRED uses that dilemma to explain Bringsjord and Matthias Scheutz’s work on how robots reason about conflicting obligations.",
+    "publisher": "WIRED",
+    "people": [
+      "Selmer Bringsjord"
+    ],
+    "stockPhoto": "stethoscope",
+    "projects": [
+      "moral-reasoning-muri"
+    ],
+    "keywords": [
+      "Robot ethics"
+    ]
+  },
+  {
+    "id": "times-union-robot-ethics",
+    "type": "NewsArticle",
+    "title": "RPI researchers work to give robots the knowledge of good and evil",
+    "url": "https://www.timesunion.com/business/article/RPI-researchers-work-to-give-robots-the-knowledge-5281365.php",
+    "genre": "Lab visit",
+    "byline": "Lab visit · Times Union",
+    "date": "2014-03-01",
+    "description": "In his office at RPI, Bringsjord gives reporter Brian Nearing a delivery robot’s dilemma: stopping for an injured person could put its time-sensitive cargo at risk.",
+    "publisher": "Times Union",
+    "people": [
+      "Selmer Bringsjord"
+    ],
+    "stockPhoto": "delivery-robot",
+    "keywords": [
+      "Robot ethics",
+      "Moral reasoning"
+    ]
+  },
+  {
+    "id": "cbs-watson",
+    "type": "NewsArticle",
+    "title": "IBM sends supercomputer Watson to college to boost its skills",
+    "url": "https://www.cbsnews.com/news/ibm-sends-supercomputer-watson-to-college-to-boost-its-skills/",
+    "genre": "Associated Press report",
+    "byline": "Associated Press report · CBS News",
+    "date": "2013-01-30",
+    "description": "When IBM announced that RPI would receive a Watson system, Bringsjord described how his graduate students might help it understand sentence structure and follow a conversation.",
+    "publisher": "CBS News",
+    "authors": [
+      {
+        "organization": "Associated Press"
+      }
+    ],
+    "people": [
+      "Selmer Bringsjord"
+    ],
+    "stockPhoto": "server-racks",
+    "projects": [
+      "watson-at-rpi"
+    ],
+    "keywords": [
+      "IBM Watson",
+      "Natural language processing"
+    ]
+  },
+  {
+    "id": "scientific-american-evil",
+    "type": "Article",
+    "title": "Are You Evil? Profiling That Which Is Truly Wicked",
+    "url": "https://www.scientificamerican.com/article/defining-evil/",
+    "genre": "Lab profile",
+    "byline": "Lab profile · Scientific American",
+    "date": "2008-10-27",
+    "description": "Bringsjord introduces E, a fictional character the team programmed to act on harmful intentions. Asking E to explain its choices gave the researchers a way to test their definition of evil.",
+    "publisher": "Scientific American",
+    "people": [
+      "Selmer Bringsjord"
+    ],
+    "stockPhoto": "balance-scales",
+    "keywords": [
+      "Moral reasoning",
+      "Artificial agents"
+    ]
+  },
+  {
+    "id": "wired-virtual-child",
+    "type": "NewsArticle",
+    "title": "AI-Based Virtual Child Plays in Second Life",
+    "url": "https://www.wired.com/2008/03/ai-based-virtua/",
+    "genre": "Research coverage",
+    "byline": "Research coverage · WIRED",
+    "date": "2008-03-15",
+    "description": "WIRED covers Eddie, a virtual child at RPI who could reason about his own beliefs, and Bringsjord’s plans for using characters like him in training simulations.",
+    "publisher": "WIRED",
+    "people": [
+      "Selmer Bringsjord"
+    ],
+    "stockPhoto": "toy-blocks",
+    "keywords": [
+      "Virtual characters",
+      "Reasoning about beliefs"
+    ]
+  },
+  {
+    "id": "nyt-computer-authors",
+    "type": "Article",
+    "title": "Computers as Authors? Literary Luddites Unite!",
+    "url": "https://www.nytimes.com/2004/11/22/books/22fict.html",
+    "genre": "Books essay",
+    "byline": "Books essay · The New York Times",
+    "date": "2004-11-22",
+    "description": "Daniel Akst considers whether a computer could write a novel, using fiction from Brutus.1, the storytelling program developed by Bringsjord and David Ferrucci.",
+    "publisher": "The New York Times",
+    "authors": [
+      "Daniel Akst"
+    ],
+    "people": [
+      "Selmer Bringsjord",
+      "David Ferrucci"
+    ],
+    "stockPhoto": "open-books",
+    "keywords": [
+      "Brutus.1",
+      "Computational creativity"
+    ]
+  },
+  {
+    "id": "latimes-brutus",
+    "type": "NewsArticle",
+    "title": "Computer Writes Fiction, But It Lacks a Certain Byte",
+    "url": "https://www.latimes.com/archives/la-xpm-2000-may-28-mn-35062-story.html",
+    "genre": "Associated Press feature",
+    "byline": "Associated Press feature · Los Angeles Times",
+    "date": "2000-05-28",
+    "description": "Michael Hill asks Bringsjord why Brutus.1 writes about betrayal. Its creators could describe what it means for one character to betray another precisely enough to turn it into a rule.",
+    "publisher": "Los Angeles Times",
+    "authors": [
+      "Michael Hill"
+    ],
+    "people": [
+      "Selmer Bringsjord"
+    ],
+    "stockPhoto": "typewriter",
+    "keywords": [
+      "Brutus.1",
+      "Computational creativity"
+    ]
+  },
+  {
+    "id": "mit-storytelling",
+    "type": "Article",
+    "title": "Chess is Too Easy",
+    "url": "https://www.technologyreview.com/1998/03/01/237087/chess-is-too-easy/",
+    "genre": "Cover story",
+    "byline": "Cover story by Selmer Bringsjord · MIT Technology Review",
+    "date": "1998-03-01",
+    "description": "After Deep Blue’s victory over Garry Kasparov, Bringsjord proposes a different test for a computer: tell a story. He uses Brutus.1 to show what it takes to write even a short scene.",
+    "publisher": "MIT Technology Review",
+    "authors": [
+      "Selmer Bringsjord"
+    ],
+    "stockPhoto": "chess-pieces",
+    "keywords": [
+      "Brutus.1",
+      "Computational creativity"
+    ]
+  }
+]

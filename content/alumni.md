@@ -1,6 +1,6 @@
 # Alumni
 
-Add one row per graduate. Link the name to a working profile and the organization to its official site when available. Use CS or CogSci for the field marked beside the name. Leave unknown fields blank; include a job title only when documented for that placement. Keep supporting evidence and earlier positions under Source notes.
+Add one row per graduate. Link the name to a working profile and the organization to its official site when available. Use CS or CogSci for the field marked beside the name. Append `(expected)` to a planned graduation year. Leave unknown fields blank; include a job title only when documented for that placement. Keep supporting evidence and earlier positions under Source notes.
 
 ## PhD
 
@@ -51,7 +51,7 @@ Add one row per graduate. Link the name to a working profile and the organizatio
 
 | Year | Name | Field | Organization | Job title |
 | --- | --- | --- | --- | --- |
-| 2027 | [Vasilije Dragovic](https://www.linkedin.com/in/vasilije-dragovic/) | CS |  |  |
+| 2027 (expected) | [Vasilije Dragovic](https://www.linkedin.com/in/vasilije-dragovic/) | CS |  |  |
 | 2026 | [Kyle Harsham](https://www.linkedin.com/in/kyleharsham) | CS |  |  |
 | 2026 | [TJ Hatch](https://ieeexplore.ieee.org/author/631268916931227) | CS |  |  |
 | 2026 | [Viane Matsibekker](https://www.linkedin.com/in/viane-matsibekker-51a1ab258/) | CS |  |  |

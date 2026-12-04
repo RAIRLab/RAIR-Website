@@ -18,6 +18,9 @@
       ],
       "contact": "selmerbringsjord@gmail.com",
       "url": "https://kryten.mm.rpi.edu/selmerbringsjord.html",
+      "profileSource": "https://faculty.rpi.edu/selmer-bringsjord",
+      "orcid": "0000-0002-5700-1990",
+      "orcidSource": "https://doi.org/10.3233/FAIA241486",
       "photo": "/portraits/selmer-bringsjord.webp",
       "photoSource": "https://web.archive.org/web/20240722162125id_/https://rair.wp.rpi.edu/files/2014/09/628x471.jpg",
       "rosterLink": "http://rair.wp.rpi.edu/members/faculty/selmer-bringsjord/",
@@ -38,6 +41,8 @@
       ],
       "contact": "oswalj@rpi.edu",
       "url": "https://jamesoswald.dev/",
+      "orcid": "0000-0003-1195-4793",
+      "orcidSource": "https://github.com/James-Oswald",
       "photo": "/portraits/james-oswald.webp",
       "photoSource": "https://web.archive.org/web/20260828124322id_/https://rair.cogsci.rpi.edu/files/2022/10/1649480269147.jpg",
       "rosterLink": "https://rair.cogsci.rpi.edu/members/graduate-students/james-oswald/",
@@ -61,6 +66,7 @@
       "contact": "fergut5@rpi.edu",
       "url": "https://faculty.rpi.edu/thomas-ferguson",
       "profileSource": "https://faculty.rpi.edu/thomas-ferguson",
+      "orcid": "0000-0002-6494-1833",
       "fields": [
         "CS",
         "CogSci"
