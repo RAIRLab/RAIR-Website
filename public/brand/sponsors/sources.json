@@ -34,18 +34,11 @@
     "context": "https://www.dvidshub.net/image/8347728/afrl-primary-logos",
     "note": "Unmodified blue AFRL logo with the full laboratory name, released by Air Force Research Laboratory via DVIDS."
   },
-  "DTO": {
-    "file": "dto.png", "width": 396, "height": 264,
-    "website": "https://www.iarpa.gov/who-we-are/history",
-    "source": "https://pdfs.semanticscholar.org/f4e7/2611e33534066614fa26de67417dbc5f29a8.pdf#page=1",
-    "context": "https://aclanthology.org/W06-3000.pdf#page=9",
-    "note": "Original star-ring mark extracted from the title slide of DTO program manager Heather McCallum-Bayliss's June 2006 invited talk."
-  },
-  "ARDA": {
-    "file": "arda.png", "width": 191, "height": 58,
-    "website": "https://www.iarpa.gov/podcast?ep=iarpa-retrospective-lessons-learned-from-10-years-of-iarpa-hard-problems-with-former-director-dr-jason-matheny-part-2#:~:text=ARDA%20became%20the%20Disruptive%20Technology%20Office",
-    "source": "https://pdfs.semanticscholar.org/f4e7/2611e33534066614fa26de67417dbc5f29a8.pdf#page=1",
-    "context": "https://cse.buffalo.edu/caeiae/skm2004/presentation_slides/B-Sessions/5B-01-delzoppo/5B-01-delzoppoC010305.pdf#page=19",
-    "note": "Original gold wordmark extracted from the same title slide. A 2004 grant acknowledgement slide confirms the mark was used for ARDA on its own."
+  "IARPA": {
+    "file": "iarpa.png", "width": 165, "height": 165,
+    "website": "https://www.iarpa.gov/",
+    "source": "https://www.iarpa.gov/images/template/images/layout/logomark.png",
+    "context": "https://www.iarpa.gov/who-we-are/history",
+    "note": "Unmodified IARPA website mark. The banner uses IARPA for its predecessors DTO and ARDA."
   }
 }

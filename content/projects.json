@@ -5,6 +5,7 @@
     "NSF": "National Science Foundation",
     "AFOSR": "Air Force Office of Scientific Research",
     "AFRL": "Air Force Research Laboratory",
+    "IARPA": "Intelligence Advanced Research Projects Activity",
     "DTO": "Disruptive Technology Office",
     "ARDA": "Advanced Research and Development Activity"
   },
@@ -14,8 +15,7 @@
     "NSF",
     "AFOSR",
     "AFRL",
-    "DTO",
-    "ARDA"
+    "IARPA"
   ],
   "projects": [
     {
