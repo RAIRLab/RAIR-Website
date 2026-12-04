@@ -68,7 +68,7 @@ ${route==='/'?'<details open class="landing-nav"><summary>Menu</summary>':''}<na
 }
 const ext='<svg class="ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M8.5 2.5h5v5M13.3 2.7 7 9M6.5 4H3v9h9v-3.5"/></svg>';
 const quick=[['/','RAIR Lab Homepage'],['https://rairlab.github.io/logic-group/','RPI Logic Group'],['https://kryten.mm.rpi.edu/selmerbringsjord.html','Prof. Bringsjord’s Homepage'],['https://github.com/RAIRLab','RAIR Lab GitHub'],['https://www.youtube.com/@rairlab7306','RAIR Lab YouTube']];
-const members=[['https://svn5.cs.rpi.edu/rair','RAIR Lab SVN Login'],['https://rpi.logicamodernapproach.com/studentSignIn','Hyperslate Login'],['https://github.com/RAIRLab/ShadowProver#readme','ShadowProver Installation']];
+const members=[['https://svn5.cs.rpi.edu/rair','RAIR Lab SVN Login'],['https://github.com/RAIRLab/ShadowProver#readme','ShadowProver Installation']];
 function linkset(title,links){return '<details class="linkset" open><summary>'+title+'</summary><div class="resource-list">'+links.map(([u,t])=>'<a href="'+u+'"><span>'+t+'</span>'+(u==='/'?'':ext)+'</a>').join('')+'</div></details>'}
 const resources='<aside class="resources" aria-label="Lab links">'+linkset('Quick Links',quick)+linkset('For Members',members)+'</aside>';
 // Links are expanded in static HTML. On phones only their headings precede
@@ -89,7 +89,7 @@ await page('/',full,'Research in logic, artificial intelligence, and cognitive s
  '<div class="board">'+resources+adaptResources+proof+'</div><script type="module" src="/assets/exhibit.js"></script>');
 function heading(title,desc,parent){return '<div class="inside"><div class="crumb">'+link('/','Home')+' / '+(parent?link(...parent)+' / ':'')+esc(title)+'</div><div class="intro"><h1>'+esc(title)+'</h1>'+(desc?'<p>'+esc(desc)+'</p>':'')+'</div>'}
 const guide=await readFile(path.join(root,'content/proof-guide.html'),'utf8');
-await page('/natural-deduction/','Graphical Natural Deduction', 'Read a natural deduction proof in one step, follow the live proof search, and explore RAIR Lab’s Slate family.',heading('Graphical Natural Deduction')+guide+'</div>','/');
+await page('/natural-deduction/','Graphical Natural Deduction', 'Read a natural deduction proof in one step, follow the live proof search, and explore the history of graphical proof tools at Rensselaer.',heading('Graphical Natural Deduction')+guide+'</div>','/');
 function interestLinks(topics){
  return topics.map(topic=>link(topicUrl(topic,content.interestArticles),topic)).join(', ');
 }

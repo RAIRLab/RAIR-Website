@@ -80,6 +80,9 @@ function finishInspector(proof,ids){
 function stopWorker(){clearTimeout(timer);clearTimeout(watchdog);worker?.terminate();worker=null}
 function fallback(){scene?.stop();scene=null;stage.hidden=true;$('text-proof').append(details);details.open=true;$('orbit-hint').hidden=true}
 function canTour(){return state==='done'&&auto.checked&&!paused&&!manualView&&watching===null&&!challengeUI.reading()&&!formulas.open&&!inspector.open&&!document.hidden}
+function playbackNote(text=''){
+ const note=$('playback-note');note.textContent=text;note.hidden=!text;
+}
 function manageTour(){
  cancelAnimationFrame(frame);lastTime=0;lastSecond=-1;
  if(state==='done'){
@@ -87,7 +90,7 @@ function manageTour(){
   $('pause').textContent=manualView||paused||watching!==null?'Resume tour':'Pause';
  }
  if(canTour()){frame=requestAnimationFrame(tick);return}
- $('playback-note').textContent=manualView?'Manual view':state==='done'?(auto.checked?'Next goal on hold':'Auto-advance off'):'Hyperslate rules';
+ playbackNote(manualView?'Manual view':state==='done'?(auto.checked?'Next goal on hold':'Auto-advance off'):'');
 }
 function holdCamera(){
  // Per-proof hold: the worker may finish, but it may not move the user's
@@ -96,11 +99,11 @@ function holdCamera(){
 }
 function tick(t){
  if(!canTour()){manageTour();return}
- if(scene?.arranging){$('playback-note').textContent='Arranging proof';lastTime=0;frame=requestAnimationFrame(tick);return}
+ if(scene?.arranging){playbackNote('Arranging proof');lastTime=0;frame=requestAnimationFrame(tick);return}
  if(lastTime)elapsed+=Math.min(t-lastTime,120);lastTime=t;
  const phase=Math.min(1,elapsed/TOUR_MS);
  if(scene&&!reduced.matches)scene.orbit(phase);const remaining=Math.ceil((TOUR_MS-elapsed)/1000);
- if(remaining!==lastSecond){$('playback-note').textContent='Next goal in '+remaining+' s';lastSecond=remaining}
+ if(remaining!==lastSecond){playbackNote('Next goal in '+remaining+' s');lastSecond=remaining}
  if(phase>=1){randomGoal();return}frame=requestAnimationFrame(tick);
 }
 function stopped(text,captionText){
