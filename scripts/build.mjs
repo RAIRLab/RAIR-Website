@@ -98,7 +98,8 @@ function memberTable(members,headingId){
  const showPhotos=members.some(p=>p.photo);
  const rows=members.map(p=>{
   const photo=p.photo?'<img class="member-photo" src="'+esc(p.photo)+'" alt="Portrait of '+esc(p.name)+'" width="80" height="80">':'';
-  return '<tr>'+(showPhotos?'<td>'+photo+'</td>':'')+'<th scope="row">'+link('/members/'+p.slug+'/',p.name)+'<span class="member-role">'+esc(p.role)+'</span></th><td>'+interestLinks(p.interests)+'</td></tr>';
+  const role=p.role?'<span class="member-role">'+esc(p.role)+'</span>':'';
+  return '<tr>'+(showPhotos?'<td>'+photo+'</td>':'')+'<th scope="row">'+link('/members/'+p.slug+'/',p.name)+role+'</th><td>'+interestLinks(p.interests)+'</td></tr>';
  });
  return '<table class="member-table" aria-labelledby="'+headingId+'"><colgroup>'+(showPhotos?'<col class="photo-column">':'')+'<col class="name-column"><col></colgroup><thead><tr>'+(showPhotos?'<th scope="col">Photo</th>':'')+'<th scope="col">Member</th><th scope="col">Research interests</th></tr></thead><tbody>'+rows.join('')+'</tbody></table>';
 }
@@ -111,8 +112,8 @@ await page('/members/','Members','RAIR Lab members, affiliated faculty, affiliat
 for(const p of people){
  const portrait=p.photo?'<img class="portrait" src="'+esc(p.photo)+'" alt="'+esc(p.name)+'">':'';
  const group=memberGroups.find(group=>group.id===p.group);
- const role=group?group.name+' · '+p.role:p.role;
- const sourceLabel=p.group==='affiliated-researchers'?'Research biography':p.role.startsWith('Doctoral Student')?'RPI student profile':'RPI faculty profile';
+ const role=[group?.name,p.role].filter(Boolean).join(' · ');
+ const sourceLabel=p.group==='affiliated-researchers'?'Research biography':p.role?.startsWith('Doctoral Student')?'RPI student profile':'RPI faculty profile';
  const source=p.profileSource?link(p.profileSource,sourceLabel):link(sources.members,'April 2026 lab roster');
  const contacts=[p.contact&&link('mailto:'+p.contact,p.contact),p.url&&p.url!==p.profileSource&&link(p.url,'Personal homepage'),
   p.orcid&&link(orcidUrl(p.orcid),'ORCID: '+p.orcid)].filter(Boolean);
