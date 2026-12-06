@@ -2,6 +2,7 @@ import {cp,mkdir,readFile,writeFile} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 import {graduateList} from './alumni.mjs';
+import {memberGroups,membersInGroup} from './member-groups.mjs';
 import {fieldKey} from './fields.mjs';
 import {degrees,readAlumni,readPublications} from './content-tables.mjs';
 import {renderMedia} from './media.mjs';
@@ -94,24 +95,25 @@ function interestLinks(topics){
  return topics.map(topic=>link(topicUrl(topic,content.interestArticles),topic)).join(', ');
 }
 function memberTable(members,headingId){
+ const showPhotos=members.some(p=>p.photo);
  const rows=members.map(p=>{
   const photo=p.photo?'<img class="member-photo" src="'+esc(p.photo)+'" alt="Portrait of '+esc(p.name)+'" width="80" height="80">':'';
-  return '<tr><td>'+photo+'</td><th scope="row">'+link('/members/'+p.slug+'/',p.name)+'<span class="member-role">'+esc(p.role)+'</span></th><td>'+interestLinks(p.interests)+'</td></tr>';
+  return '<tr>'+(showPhotos?'<td>'+photo+'</td>':'')+'<th scope="row">'+link('/members/'+p.slug+'/',p.name)+'<span class="member-role">'+esc(p.role)+'</span></th><td>'+interestLinks(p.interests)+'</td></tr>';
  });
- return '<table class="member-table" aria-labelledby="'+headingId+'"><colgroup><col class="photo-column"><col class="name-column"><col></colgroup><thead><tr><th scope="col">Photo</th><th scope="col">Member</th><th scope="col">Research interests</th></tr></thead><tbody>'+rows.join('')+'</tbody></table>';
+ return '<table class="member-table" aria-labelledby="'+headingId+'"><colgroup>'+(showPhotos?'<col class="photo-column">':'')+'<col class="name-column"><col></colgroup><thead><tr>'+(showPhotos?'<th scope="col">Photo</th>':'')+'<th scope="col">Member</th><th scope="col">Research interests</th></tr></thead><tbody>'+rows.join('')+'</tbody></table>';
 }
-const current=people.filter(p=>p.group!=='associated-faculty'), faculty=people.filter(p=>p.group==='associated-faculty');
-const directorySections=[['current-members','Current members'],['associated-faculty','Affiliated Faculty'],['alumni','Alumni']];
-const directoryNav='<nav class="directory-nav" aria-label="Member directory sections">'+directorySections.map(([id,label])=>link('#'+id,label)).join('')+'</nav>';
-const directorySection=([id,title],html)=>'<section aria-labelledby="'+id+'"><h2 class="directory-title" id="'+id+'">'+title+'</h2>'+html+'</section>';
-await page('/members/','Members','RAIR Lab members, affiliated faculty, and alumni.',heading('Members')+directoryNav+
- directorySection(directorySections[0],memberTable(current,'current-members'))+
- directorySection(directorySections[1],memberTable(faculty,'associated-faculty'))+
- directorySection(directorySections[2],fieldKey+degrees.map(d=>graduateList(alumni,d)).join(''))+'</div>');
+const directorySections=[...memberGroups,{id:'alumni',name:'Alumni'}];
+const directoryNav='<nav class="directory-nav" aria-label="Member directory sections">'+directorySections.map(({id,name})=>link('#'+id,name)).join('')+'</nav>';
+const directorySection=({id,name:title},html)=>'<section aria-labelledby="'+id+'"><h2 class="directory-title" id="'+id+'">'+title+'</h2>'+html+'</section>';
+await page('/members/','Members','RAIR Lab members, affiliated faculty, affiliated researchers, and alumni.',heading('Members')+directoryNav+
+ memberGroups.map(group=>directorySection(group,memberTable(membersInGroup(people,group.id),group.id))).join('')+
+ directorySection(directorySections.at(-1),fieldKey+degrees.map(d=>graduateList(alumni,d)).join(''))+'</div>');
 for(const p of people){
  const portrait=p.photo?'<img class="portrait" src="'+esc(p.photo)+'" alt="'+esc(p.name)+'">':'';
- const role=(p.group==='associated-faculty'?'Affiliated Faculty · ':'')+p.role;
- const source=p.profileSource?link(p.profileSource,p.role.startsWith('Doctoral Student')?'RPI student profile':'RPI faculty profile'):link(sources.members,'April 2026 lab roster');
+ const group=memberGroups.find(group=>group.id===p.group);
+ const role=group?group.name+' · '+p.role:p.role;
+ const sourceLabel=p.group==='affiliated-researchers'?'Research biography':p.role.startsWith('Doctoral Student')?'RPI student profile':'RPI faculty profile';
+ const source=p.profileSource?link(p.profileSource,sourceLabel):link(sources.members,'April 2026 lab roster');
  const contacts=[p.contact&&link('mailto:'+p.contact,p.contact),p.url&&p.url!==p.profileSource&&link(p.url,'Personal homepage'),
   p.orcid&&link(orcidUrl(p.orcid),'ORCID: '+p.orcid)].filter(Boolean);
  const contactSection=contacts.length?'<h2>Contact</h2>'+contacts.map(c=>'<p>'+c+'</p>').join(''):'';

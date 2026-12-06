@@ -1,4 +1,5 @@
 import {alumniInDirectoryOrder} from './alumni.mjs';
+import {memberGroups, membersInGroup} from './member-groups.mjs';
 import {fields} from './fields.mjs';
 import {clipUrl, videoId} from './media.mjs';
 import {publicationAnchor, publicationSchema} from './publication-schema.mjs';
@@ -63,8 +64,6 @@ export function buildStructuredData({full, description, people, alumni, publicat
   }
   const alumniId = a => url('/members/#' + a.slug);
   const profileId = p => url(memberPage(p.slug) + '#person');
-  const current = people.filter(p => p.group !== 'associated-faculty');
-  const faculty = people.filter(p => p.group === 'associated-faculty');
   const topics = names => names.map(name => ({'@type': 'DefinedTerm', name, url: topicUrl(name, interestArticles)}));
   const cleanPerson = name => aliases[name] ?? name;
   function person(citedName) {
@@ -91,18 +90,22 @@ export function buildStructuredData({full, description, people, alumni, publicat
   };
   const site = {'@type': 'WebSite', '@id': siteId, url: url('/'), name: full, alternateName: 'RAIR Lab',
     publisher: labRef, inLanguage: 'en'};
-  const profile = p => ({
-    ...person(p.name), mainEntityOfPage: url(memberPage(p.slug) + '#webpage'),
-    alternateName: nonempty(Object.keys(aliases).filter(n => aliases[n] === p.name)),
-    jobTitle: p.role, memberOf: p.group === 'associated-faculty' ? undefined : labRef,
-    affiliation: p.group === 'associated-faculty' ? [labRef, rpiRef] : rpiRef,
-    worksFor: p.group === 'associated-faculty' ? rpiRef : undefined,
-    knowsAbout: topics(p.interests),
-    email: p.contact,
-    sameAs: nonempty(unique([p.url, p.profileSource, p.orcid && orcidUrl(p.orcid)])),
-    identifier: p.orcid ? {'@type': 'PropertyValue', propertyID: 'ORCID', value: p.orcid, url: orcidUrl(p.orcid)} : undefined,
-    image: p.photo ? {'@type': 'ImageObject', contentUrl: url(p.photo), caption: p.name} : undefined,
-  });
+  function profile(p) {
+    const grad = graduatesByName.get(p.name);
+    return {
+      ...grad,
+      ...person(p.name), mainEntityOfPage: url(memberPage(p.slug) + '#webpage'),
+      alternateName: nonempty(Object.keys(aliases).filter(n => aliases[n] === p.name)),
+      jobTitle: grad?.jobTitle ?? p.role, memberOf: p.group ? undefined : labRef,
+      affiliation: p.group === 'affiliated-researchers' ? labRef : p.group === 'associated-faculty' ? [labRef, rpiRef] : rpiRef,
+      worksFor: p.group === 'associated-faculty' ? rpiRef : grad?.worksFor,
+      knowsAbout: topics(p.interests),
+      email: p.contact,
+      sameAs: nonempty(unique([...(grad?.sameAs ?? []), p.url, p.profileSource, p.orcid && orcidUrl(p.orcid)])),
+      identifier: p.orcid ? {'@type': 'PropertyValue', propertyID: 'ORCID', value: p.orcid, url: orcidUrl(p.orcid)} : undefined,
+      image: p.photo ? {'@type': 'ImageObject', contentUrl: url(p.photo), caption: p.name} : undefined,
+    };
+  }
   function graduate(entries) {
     const [a] = entries;
     const employer = entries.find(a => a.organization)?.organization;
@@ -125,7 +128,10 @@ export function buildStructuredData({full, description, people, alumni, publicat
     };
   }
   const grads = [...alumniGroups.values()].map(graduate);
-  byUniqueKey([...people.map(profile), ...grads], n => n['@id']);
+  const graduatesByName = byUniqueKey(grads, n => n.name);
+  const profiles = byUniqueKey(people.map(profile), n => n.name);
+  const directoryPeople = [...profiles.values(), ...grads.filter(g => !profiles.has(g.name))];
+  byUniqueKey(directoryPeople, n => n['@id']);
 
   const projectsById = byUniqueKey(catalog.projects, p => p.id);
   const paperForUrl = byUniqueKey(publications.filter(p => p.url), p => p.url);
@@ -234,24 +240,22 @@ export function buildStructuredData({full, description, people, alumni, publicat
   byUniqueKey(storyNodes, s => s['@id']);
 
   const sections = new Map();
-  const addDirectory = (route, nodeLists, citations) => {
-    const nodes = nodeLists.flatMap(({nodes}) => nodes);
+  const addDirectory = (route, nodeLists, citations, nodes = nodeLists.flatMap(list => list.nodes)) => {
     const lists = nodeLists.map(({id, name, nodes, anchors}) => list(url(route + '#' + id), name,
       nodes.map((node, i) => ({node, url: anchors?.[i] ?? node.url})), url(route + '#' + id)));
     sections.set(route, {type: 'CollectionPage', main: lists.map(node => ref(node['@id'])), nodes: [...lists, ...nodes], citations});
   };
   addDirectory('/members/', [
-    {id: 'current-members', name: 'Current members', nodes: current.map(profile)},
-    {id: 'associated-faculty', name: 'Affiliated Faculty', nodes: faculty.map(profile)},
+    ...memberGroups.map(({id, name}) => ({id, name, nodes: membersInGroup(people, id).map(p => profiles.get(p.name))})),
     {id: 'alumni', name: 'Alumni', nodes: grads}
-  ], [sources.members]);
+  ], [sources.members], directoryPeople);
   addDirectory('/projects/', [{id: 'research-projects', name: 'Research projects', nodes: projectNodes}], [sources.projects]);
   addDirectory('/publications/', [{id: 'bibliography', name: 'Publication bibliography', nodes: paperNodes,
     anchors: publications.map(paperRecord)}], [bibliographyUrl]);
   addDirectory('/media/', [{id: 'selected-appearances', name: 'Media appearances', nodes: storyNodes,
     anchors: stories.map(s => url('/media/#' + s.id))}], [mediaSources.index, mediaSources.clips]);
   for (const p of people) {
-    sections.set(memberPage(p.slug), {type: 'ProfilePage', main: ref(profileId(p)), nodes: [profile(p)],
+    sections.set(memberPage(p.slug), {type: 'ProfilePage', main: ref(profileId(p)), nodes: [profiles.get(p.name)],
       citations: unique([p.profileSource || sources.members, p.photoSource, p.orcidSource])});
   }
   sections.set('/', {main: labRef});

@@ -121,6 +121,36 @@
       "fields": [
         "CogSci"
       ]
+    },
+    {
+      "slug": "naveen-sundar-govindarajulu",
+      "name": "Naveen Sundar Govindarajulu",
+      "group": "affiliated-researchers",
+      "role": "Machine Learning Engineer, Meta",
+      "interests": [
+        "Automated reasoning",
+        "Machine ethics",
+        "Cognitive robotics"
+      ],
+      "profileSource": "https://conferences.au.dk/robo-philosophy/workshops/workshop-4-speakers-phronesis-and-computation-current-perspectives",
+      "fields": [
+        "CS"
+      ]
+    },
+    {
+      "slug": "paul-bello",
+      "name": "Paul Bello",
+      "group": "affiliated-researchers",
+      "role": "Section Head, U.S. Naval Research Laboratory",
+      "interests": [
+        "Cognitive architectures",
+        "Attention",
+        "Consciousness"
+      ],
+      "profileSource": "https://basicresearch.defense.gov/Portals/61/Future%20Directions%20in%20Human%20Machine%20Teaming%20Workshop%20report%20%20%28for%20public%20release%29.pdf#page=27",
+      "fields": [
+        "CogSci"
+      ]
     }
   ],
   "projects": [
