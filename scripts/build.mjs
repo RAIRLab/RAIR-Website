@@ -6,7 +6,6 @@ import {memberGroups,membersInGroup} from './member-groups.mjs';
 import {fieldKey} from './fields.mjs';
 import {degrees,readAlumni,readPublications} from './content-tables.mjs';
 import {renderMedia} from './media.mjs';
-import {proofPanel} from './proof-panel.mjs';
 import {projectDirectory} from './projects.mjs';
 import {publicationAnchor} from './publication-schema.mjs';
 import {buildStructuredData,jsonLd,orcidUrl,topicUrl} from './structured-data.mjs';
@@ -85,12 +84,12 @@ const adaptResources=`<script>{
  nav.addEventListener('keydown',event=>{if(menu.matches&&event.key==='Escape'&&nav.open){nav.open=false;nav.querySelector('summary').focus()}});
  resources.addEventListener('keydown',event=>{if(mobile.matches&&event.key==='Escape'){const group=event.target.closest('details');if(group?.open){group.open=false;group.querySelector('summary').focus()}}});
 }</script>`;
-const proof=proofPanel();
+const portrait='<figure class="home-portrait"><img src="/portraits/selmer-bringsjord-home.jpg" width="1080" height="1080" alt="Selmer Bringsjord"><figcaption>Selmer Bringsjord · <a href="https://www.rpi.edu/barraisers">Rensselaer Polytechnic Institute</a></figcaption></figure>';
 await page('/',full,'Research in logic, artificial intelligence, and cognitive science at Rensselaer Polytechnic Institute. Find lab resources, people, projects, and information for prospective students.',
- '<div class="board">'+resources+adaptResources+proof+'</div><script type="module" src="/assets/exhibit.js"></script>');
+ '<div class="board">'+resources+adaptResources+portrait+'</div>');
 function heading(title,desc,parent){return '<div class="inside"><div class="crumb">'+link('/','Home')+' / '+(parent?link(...parent)+' / ':'')+esc(title)+'</div><div class="intro"><h1>'+esc(title)+'</h1>'+(desc?'<p>'+esc(desc)+'</p>':'')+'</div>'}
 const guide=await readFile(path.join(root,'content/proof-guide.html'),'utf8');
-await page('/natural-deduction/','Graphical Natural Deduction', 'Read a natural deduction proof in one step, follow the live proof search, and explore the history of graphical proof tools at Rensselaer.',heading('Graphical Natural Deduction')+guide+'</div>','/');
+await page('/natural-deduction/','Graphical Natural Deduction', 'Read a natural deduction proof in one step and explore the history of graphical proof tools at Rensselaer.',heading('Graphical Natural Deduction')+guide+'</div>','/');
 function interestLinks(topics){
  return topics.map(topic=>link(topicUrl(topic,content.interestArticles),topic)).join(', ');
 }

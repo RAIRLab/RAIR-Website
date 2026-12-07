@@ -67,7 +67,11 @@ h1,h2,h3,p{margin:0}h1{font-weight:550;font-size:clamp(2.65rem,5vw,4.7rem);line-
 .bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:clamp(1rem,1.8vw,2rem)}
 .lab-title{max-width:31ch;font-size:1rem;line-height:1.24;letter-spacing:-.018em;font-weight:600;text-wrap:balance}
 .board{display:grid;grid-template-columns:minmax(0,1fr) clamp(11.5rem,15vw,14rem);grid-template-areas:"proof links";gap:clamp(1.25rem,2vw,2.5rem);align-items:start;padding-block:clamp(1rem,1.8vw,2rem)}
-.board>.proof-panel{grid-area:proof}
+.board>.proof-panel,.board>.home-portrait{grid-area:proof}
+.home-portrait{margin:0;min-width:0;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem}
+.home-portrait img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(100dvh - 10rem);object-fit:contain}
+.home-portrait figcaption{font-size:.8rem;text-align:center;color:var(--ink)}
+@media(max-width:740px){.home-portrait img{max-height:calc(100dvh - 12rem)}}
 .resources{grid-area:links;min-width:0}
 .linkset{border-top:2px solid #899895}
 .linkset+.linkset{margin-top:2rem}
